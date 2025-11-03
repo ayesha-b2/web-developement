@@ -1719,6 +1719,57 @@
     .faq-question > * {
       float: none !important;
     }
+    /* 🌸 Search Wrapper */
+.loapSearchWrapper_001 {
+  position: relative; /* ✅ key point for proper positioning */
+  width: auto;
+  max-width: 100%;
+}
+
+/* 🌿 Search Input */
+#navinp {
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  height: auto;
+  width: 100%; /* ✅ make it responsive */
+  max-width: 100%;
+  box-shadow: 10px 5px 10px 5px rgba(0, 0, 0, 0.2);
+  border: 2px solid white;
+  background: linear-gradient(to right, #ff1493, #ffabe0);
+  color: white;
+  padding: 10px 15px;
+}
+
+/* 🌷 Suggestion Box */
+.loapSuggestionBox_001 {
+  position: absolute;
+  top: 100%; /* appears directly below the input */
+  left: 0;
+  width: 100%; /* ✅ matches #navinp width */
+  background: linear-gradient(135deg, #ffe6eb 0%, #ffd6e0 50%, #ffc2d1 100%);
+  border: 1px solid #ddd;
+  border-radius: 0 0 8px 8px;
+  z-index: 999;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 🌼 Suggestion Items */
+.loapSuggestionItem_001 {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #EC167F;
+  transition: background 0.2s ease;
+}
+
+.loapSuggestionItem_001:hover {
+  background: #EC167F;
+  color: white;
+}
+
  </style>
 </head>
 <body>
@@ -1771,38 +1822,23 @@
             <li><a class="dropdown-item" href="single flower.html">White Rose</a></li>
             <li><a class="dropdown-item" href="single flower.html">Daisy</a></li>
               <li><a class="dropdown-item" href="single flower.html">Defodils</a></li>
-            <li><a class="dropdown-item" href="single flower.html">Tulip</a></li>
-            <li><a class="dropdown-item" href="single flower.html">Orchid</a></li>
-             <li><a class="dropdown-item" href="single flower.html">Lavender</a></li>
-              <li><a class="dropdown-item" href="single flower.html"> Bluebell flower</a></li>
-                <li><a class="dropdown-item" href="single flower.html">Iris</a></li>
-
+           
 
             
           </ul>
         </li>
-          <li class="nav-item">                                     
-
-          <a class="nav-link" href="Flower Basket.html" id="flo1"> Flower Basket</a>
-        </li>
          
-         <li class="nav-item">                                     
-
-          <a class="nav-link" href="wedding.html" id="box">Wedding</a>
-        </li>
         <li class="nav-item dropdown">
           <a class="nav-link " href="ocassion.html" role="button" aria-expanded="false" id="box">
             Ocassions 
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
             <li><a class="dropdown-item" href="ocassion.html">Birthday</a></li>
-            <li><a class="dropdown-item" href="ocassion.html">Get well soon</a></li>
+            <li><a class="dropdown-item" href="ocassion.html">Wedding</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Father's day</a></li>
               <li><a class="dropdown-item" href="ocassion.html">Christmas</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Mother's day</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Anniversary</a></li>
-             <li><a class="dropdown-item" href="ocassion.html">Eid</a></li>
-              <li><a class="dropdown-item" href="ocassion.html"> Sympathy</a></li>
                 <li><a class="dropdown-item" href="ocassion.html">Congratulations</a></li>
 
 
@@ -2430,22 +2466,13 @@
       "white rose": "single flower.html",
        "daisy": "single flower.html",
         "defodils": "single flower.html",
-         "tulip": "single flower.html",
-          "orchid": "single flower.html",
-           "lavender": "single flower.html",
-            "Bluebell": "single flower.html",
-             "iris": "single flower.html",
-    "flower basket": "Flower Basket.html",
-    "wedding": "wedding.html",
+    "wedding": "ocassion.html",
     "ocassion": "ocassion.html",
     "birthday": "ocassion.html",
-    "get well soon": "ocassion.html",
      "christmas": "ocassion.html",
       "mother day": "ocassion.html",
        "father day": "ocassion.html",
         "anniversary": "ocassion.html",
-         "eid": "ocassion.html",
-          "sympathy": "ocassion.html",
            "congractulation": "ocassion.html",
 
     

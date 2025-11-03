@@ -6,6 +6,9 @@
   <title>Document</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
  <style>
  @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
@@ -1268,8 +1271,1393 @@
   max-width: 100%;
   overflow-x: hidden;
 }
+/* 🌸 Search Wrapper */
+.loapSearchWrapper_001 {
+  position: relative; /* ✅ key point for proper positioning */
+  width: auto;
+  max-width: 100%;
+}
 
+/* 🌿 Search Input */
+#navinp {
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  height: auto;
+  width: 100%; /* ✅ make it responsive */
+  max-width: 100%;
+  box-shadow: 10px 5px 10px 5px rgba(0, 0, 0, 0.2);
+  border: 2px solid white;
+  background: linear-gradient(to right, #ff1493, #ffabe0);
+  color: white;
+  padding: 10px 15px;
+}
 
+/* 🌷 Suggestion Box */
+.loapSuggestionBox_001 {
+  position: absolute;
+  top: 100%; /* appears directly below the input */
+  left: 0;
+  width: 100%; /* ✅ matches #navinp width */
+  background: linear-gradient(135deg, #ffe6eb 0%, #ffd6e0 50%, #ffc2d1 100%);
+  border: 1px solid #ddd;
+  border-radius: 0 0 8px 8px;
+  z-index: 999;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 🌼 Suggestion Items */
+.loapSuggestionItem_001 {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #EC167F;
+  transition: background 0.2s ease;
+}
+
+.loapSuggestionItem_001:hover {
+  background: #EC167F;
+  color: white;
+}
+
+        /* CSS Variables - Alien Themed */
+        :root {
+            --nebulaPetal-10: #fff5f7;
+            --nebulaPetal-50: #fdf2f8;
+            --nebulaPetal-100: #fce7f3;
+            --nebulaPetal-200: #fbcfe8;
+            --nebulaPetal-300: #f9a8d4;
+            --nebulaPetal-400: #f472b6;
+            --nebulaPetal-500: #ec4899;
+            --nebulaPetal-600: #db2777;
+            --nebulaPetal-700: #be185d;
+            --nebulaPetal-800: #9d174d;
+            --nebulaPetal-900: #831843;
+            --galaxyMilk: #ffffff;
+            --cosmoBlush: #fdf2f8;
+            --starlaceWhite: #fefefe;
+
+             --cosmicCursive: 'Great Vibes', cursive;
+            --quantumSans: 'Inter', sans-serif;
+
+              /* Shadows & Glows */
+            --orbPetalGlow: 0 4px 20px rgba(236, 114, 146, 0.15);
+            --nebulaShadow: 0 8px 30px rgba(236, 114, 146, 0.2);
+            --cosmicHighlight: 0 0 0 2px var(--nebulaPetal-200);
+            
+            /* Transitions */
+            --quantumTransition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --stellarTransition: all 0.6s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .cosmic-wrapper {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--cosmoBlush);
+            min-height: 100vh;
+        }
+
+        /* Header Styles */
+        .galacticBlossomTitle {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4.5rem;
+            color: var(--nebulaPetal-700);
+            text-align: center;
+            margin-bottom: 1rem;
+            animation: shimmerEclipse 8s infinite linear;
+        }
+
+        .stellarBloomHeader {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3rem;
+            color: var(--nebulaPetal-800);
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        .stellarBloomHeader::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--nebulaPetal-400), transparent);
+        }
+
+        .nebulaTagline {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.25rem;
+            color: var(--nebulaPetal-600);
+            text-align: center;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .cosmicBloomContainer {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .stellarNebulaHero {
+            background: linear-gradient(135deg, var(--nebulaPetal-50) 0%, var(--nebulaPetal-100) 100%);
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .orbitalPetalDrift {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 30%, var(--nebulaPetal-200) 2px, transparent 3px),
+                radial-gradient(circle at 80% 70%, var(--nebulaPetal-300) 2px, transparent 3px);
+            background-size: 200px 200px, 300px 300px;
+            animation: petalDriftWaltz 30s infinite linear;
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        /* Main Content */
+        .quantumFloralUniverse {
+            background-color: var(--cosmoBlush);
+            padding: 4rem 0;
+        }
+
+        .cosmicFloralSector {
+            padding: 4rem 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .cosmicFloralSector.quantumReveal {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .quantumPetalGrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Enhanced Card Hover Effects */
+        .orbPetalCard {
+            background: var(--galaxyMilk);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(236, 72, 153, 0.1);
+            transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            opacity: 0;
+            transform: translateY(20px);
+            border: 1px solid transparent;
+        }
+
+        .orbPetalCard.quantumBloom {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .orbPetalCard::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(248, 113, 182, 0.1), 
+                transparent);
+            transition: left 0.8s ease;
+            z-index: 2;
+        }
+
+        .orbPetalCard::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, var(--nebulaPetal-200) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: all 0.6s ease;
+            z-index: 1;
+        }
+
+        .orbPetalCard:hover {
+            transform: translateY(-12px) scale(1.02) rotate3d(1, 1, 0, 5deg);
+            box-shadow: 
+                0 25px 50px rgba(236, 72, 153, 0.25),
+                0 0 0 1px var(--nebulaPetal-200),
+                inset 0 0 30px rgba(251, 207, 232, 0.3);
+            border: 1px solid var(--nebulaPetal-300);
+            animation: floatingPetal 3s ease-in-out infinite;
+        }
+
+        .orbPetalCard:hover::before {
+            left: 100%;
+        }
+
+        .orbPetalCard:hover::after {
+            width: 120%;
+            height: 120%;
+            opacity: 0.3;
+        }
+
+        /* Enhanced Image Container Effects */
+        .cosmicImageContainer {
+            position: relative;
+            overflow: hidden;
+            height: 250px;
+        }
+
+        .cosmicImageContainer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, 
+                transparent 0%, 
+                var(--nebulaPetal-100) 50%, 
+                transparent 100%);
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            z-index: 2;
+            mix-blend-mode: overlay;
+        }
+
+        .orbPetalCard:hover .cosmicImageContainer::before {
+            opacity: 0.6;
+            animation: cosmicShimmer 2s ease-in-out;
+        }
+
+        .quantumFloralImage {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            filter: brightness(0.95) saturate(0.9);
+        }
+
+        .orbPetalCard:hover .quantumFloralImage {
+            transform: scale(1.15) rotate(1deg);
+            filter: brightness(1.1) saturate(1.2) contrast(1.1);
+        }
+
+        /* Card Content Enhanced */
+        .nebulaCardContent {
+            padding: 1.5rem;
+            position: relative;
+            z-index: 3;
+            background: var(--galaxyMilk);
+            transition: all 0.4s ease;
+        }
+
+        .orbPetalCard:hover .nebulaCardContent {
+            background: linear-gradient(to bottom, var(--galaxyMilk) 0%, var(--nebulaPetal-50) 100%);
+        }
+
+        .cosmicBloomTitle {
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.5rem;
+            color: var(--nebulaPetal-800);
+            margin-bottom: 0.5rem;
+            transition: all 0.4s ease;
+            position: relative;
+            display: inline-block;
+        }
+
+        .orbPetalCard:hover .cosmicBloomTitle {
+            color: var(--nebulaPetal-900);
+            transform: translateX(5px);
+            text-shadow: 0 2px 8px rgba(190, 24, 93, 0.2);
+        }
+
+        .cosmicBloomTitle::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--nebulaPetal-500);
+            transition: width 0.4s ease;
+        }
+
+        .orbPetalCard:hover .cosmicBloomTitle::after {
+            width: 100%;
+        }
+
+        .stellarDescription {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: var(--nebulaPetal-700);
+            line-height: 1.5;
+            margin-bottom: 1rem;
+            transition: all 0.4s ease;
+            opacity: 0.9;
+        }
+
+        .orbPetalCard:hover .stellarDescription {
+            opacity: 1;
+            transform: translateX(3px);
+            color: var(--nebulaPetal-800);
+        }
+
+        /* Pricing Section Enhanced */
+        .quantumPricing {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--nebulaPetal-100);
+            transition: all 0.4s ease;
+        }
+
+        .orbPetalCard:hover .quantumPricing {
+            border-top-color: var(--nebulaPetal-300);
+            transform: translateY(-2px);
+        }
+
+        .cosmicPriceTag {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--nebulaPetal-700);
+            transition: all 0.4s ease;
+            position: relative;
+            display: inline-block;
+        }
+
+        .orbPetalCard:hover .cosmicPriceTag {
+            color: var(--nebulaPetal-800);
+            transform: scale(1.1);
+            text-shadow: 0 2px 10px rgba(236, 72, 153, 0.3);
+        }
+
+        .cosmicPriceTag::before {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--nebulaPetal-500), var(--nebulaPetal-300));
+            transition: width 0.4s ease;
+        }
+
+        .orbPetalCard:hover .cosmicPriceTag::before {
+            width: 100%;
+        }
+
+        /* Enhanced Button Hover Effects */
+        .cometPetalBtn {
+            background: linear-gradient(135deg, var(--nebulaPetal-400), var(--nebulaPetal-600));
+            color: var(--galaxyMilk);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cometPetalBtn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.4), 
+                transparent);
+            transition: left 0.8s ease;
+        }
+
+        .cometPetalBtn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: all 0.6s ease;
+        }
+
+        .cometPetalBtn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 
+                0 12px 30px rgba(236, 72, 153, 0.5),
+                0 0 0 2px rgba(255, 255, 255, 0.8),
+                inset 0 0 20px rgba(255, 255, 255, 0.2);
+            background: linear-gradient(135deg, var(--nebulaPetal-500), var(--nebulaPetal-700));
+            letter-spacing: 2px;
+        }
+
+        .cometPetalBtn:hover::before {
+            left: 100%;
+        }
+
+        .cometPetalBtn:hover::after {
+            width: 300px;
+            height: 300px;
+            opacity: 0;
+        }
+
+        /* Quick Add Button Enhanced Effects */
+        .phoenixQuickAdd {
+            background: var(--nebulaPetal-100);
+            color: var(--nebulaPetal-700);
+            border: 2px solid var(--nebulaPetal-300);
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .phoenixQuickAdd::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--nebulaPetal-400), var(--nebulaPetal-600));
+            clip-path: circle(0% at 50% 50%);
+            transition: clip-path 0.6s ease;
+            z-index: 1;
+        }
+
+        .phoenixQuickAdd::after {
+            content: '+';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--galaxyMilk);
+            z-index: 2;
+            transition: transform 0.4s ease;
+        }
+
+        .phoenixQuickAdd span {
+            position: relative;
+            z-index: 3;
+            transition: color 0.3s ease;
+        }
+
+        .phoenixQuickAdd:hover {
+            transform: translateY(-3px) scale(1.05);
+            border-color: var(--nebulaPetal-500);
+            box-shadow: 
+                0 8px 25px rgba(236, 72, 153, 0.3),
+                0 0 15px rgba(248, 113, 182, 0.4);
+            letter-spacing: 1px;
+        }
+
+        .phoenixQuickAdd:hover::before {
+            clip-path: circle(100% at 50% 50%);
+        }
+
+        .phoenixQuickAdd:hover::after {
+            transform: translate(-50%, -50%) scale(1) rotate(90deg);
+            animation: spinAdd 0.6s ease;
+        }
+
+        .phoenixQuickAdd:hover span {
+            color: var(--galaxyMilk);
+        }
+
+        /* Floating Cart Button */
+        .cosmicCartBtn {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            background: linear-gradient(135deg, var(--nebulaPetal-500), var(--nebulaPetal-700));
+            color: var(--galaxyMilk);
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cosmicCartBtn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 
+                0 15px 35px rgba(236, 72, 153, 0.5),
+                0 0 0 3px rgba(255, 255, 255, 0.8);
+            background: linear-gradient(135deg, var(--nebulaPetal-600), var(--nebulaPetal-800));
+        }
+
+        .cartBadge {
+            background: var(--galaxyMilk);
+            color: var(--nebulaPetal-700);
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .cosmicCartBtn:hover .cartBadge {
+            transform: scale(1.2);
+            background: var(--nebulaPetal-100);
+        }
+
+        /* Cart Modal */
+        .cosmicCartModal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .cosmicCartModal.celestialReveal {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .cartModalContent {
+            background: var(--galaxyMilk);
+            border-radius: 20px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+            transform: translateY(30px);
+            transition: transform 0.4s ease;
+        }
+
+        .cosmicCartModal.celestialReveal .cartModalContent {
+            transform: translateY(0);
+        }
+
+        .cartHeader {
+            background: linear-gradient(135deg, var(--nebulaPetal-500), var(--nebulaPetal-700));
+            color: var(--galaxyMilk);
+            padding: 1.5rem 2rem;
+            border-radius: 20px 20px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cartHeader h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+        }
+
+        .closeCartBtn {
+            background: none;
+            border: none;
+            color: var(--galaxyMilk);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .closeCartBtn:hover {
+            transform: scale(1.2);
+        }
+
+        .cartItems {
+            padding: 2rem;
+        }
+
+        .cartItem {
+            display: flex;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--nebulaPetal-100);
+        }
+
+        .cartItemImage {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+
+        .cartItemDetails {
+            flex: 1;
+        }
+
+        .cartItemName {
+            font-weight: 600;
+            color: var(--nebulaPetal-800);
+            margin-bottom: 0.25rem;
+        }
+
+        .cartItemPrice {
+            color: var(--nebulaPetal-600);
+            font-weight: 500;
+        }
+
+        .cartItemActions {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .quantityBtn {
+            background: var(--nebulaPetal-100);
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .quantityBtn:hover {
+            background: var(--nebulaPetal-200);
+            transform: scale(1.1);
+        }
+
+        .itemQuantity {
+            margin: 0 0.5rem;
+            font-weight: 600;
+        }
+
+        .removeItemBtn {
+            background: var(--nebulaPetal-100);
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: var(--nebulaPetal-700);
+        }
+
+        .removeItemBtn:hover {
+            background: var(--nebulaPetal-200);
+            transform: translateY(-2px);
+        }
+
+        .cartSummary {
+            padding: 1.5rem 2rem;
+            background: var(--nebulaPetal-50);
+            border-radius: 0 0 20px 20px;
+        }
+
+        .summaryRow {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .summaryTotal {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--nebulaPetal-800);
+            border-top: 2px solid var(--nebulaPetal-200);
+            padding-top: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .checkoutBtn {
+            background: linear-gradient(135deg, var(--nebulaPetal-500), var(--nebulaPetal-700));
+            color: var(--galaxyMilk);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .checkoutBtn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+        }
+
+        .emptyCart {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: var(--nebulaPetal-600);
+        }
+
+        .emptyCartIcon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        .celestialFooter {
+            background: linear-gradient(135deg, var(--nebulaPetal-800), var(--nebulaPetal-900));
+            color: var(--galaxyMilk);
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .quantumFooterGrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .lunarFooterSection h3 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--nebulaPetal-200);
+        }
+
+        .lunarFooterLinks {
+            list-style: none;
+        }
+
+        .lunarFooterLinks li {
+            margin-bottom: 0.5rem;
+        }
+
+        .lunarFooterLinks a {
+            color: var(--nebulaPetal-200);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .lunarFooterLinks a:hover {
+            color: var(--nebulaPetal-100);
+        }
+
+        /* Control Panel */
+        .cosmicControlPanel {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            z-index: 1000;
+        }
+
+        .cosmicControlBtn {
+            background: var(--nebulaPetal-500);
+            color: var(--galaxyMilk);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cosmicControlBtn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.2) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .cosmicControlBtn:hover {
+            transform: scale(1.15) rotate(180deg);
+            box-shadow: 
+                0 10px 30px rgba(236, 72, 153, 0.5),
+                0 0 0 3px rgba(255, 255, 255, 0.8);
+            background: var(--nebulaPetal-600);
+            animation: pulseGlow 2s infinite;
+        }
+
+        .cosmicControlBtn:hover::before {
+            transform: translateX(100%);
+        }
+
+        /* Back to Top Button */
+        .cosmicScrollTop {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--nebulaPetal-500);
+            color: var(--galaxyMilk);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.3);
+            font-size: 1.5rem;
+            font-weight: bold;
+            z-index: 1000;
+        }
+
+        .cosmicScrollTop.celestialReveal {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .cosmicScrollTop:hover {
+            transform: translateY(-8px) scale(1.1);
+            background: var(--nebulaPetal-600);
+            box-shadow: 
+                0 15px 35px rgba(236, 72, 153, 0.4),
+                0 0 0 3px rgba(255, 255, 255, 0.8);
+            animation: bounceUp 0.6s ease infinite alternate;
+        }
+
+        /* Checkout Modal Styles - Updated for better height management */
+        .cosmicCheckoutModal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 3000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            padding: 1rem;
+        }
+
+        .cosmicCheckoutModal.stellarReveal {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .checkoutModalContent {
+            background: linear-gradient(135deg, var(--nebulaPetal-50), var(--galaxyMilk));
+            border-radius: 24px;
+            width: 90%;
+            max-width: 500px;
+            max-height: 85vh;
+            box-shadow: 
+                0 30px 60px rgba(0, 0, 0, 0.3),
+                0 0 0 1px rgba(255, 255, 255, 0.1);
+            transform: translateY(50px) scale(0.9);
+            transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cosmicCheckoutModal.stellarReveal .checkoutModalContent {
+            transform: translateY(0) scale(1);
+        }
+
+        .checkoutModalContent::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, 
+                var(--nebulaPetal-400), 
+                var(--nebulaPetal-600), 
+                var(--nebulaPetal-400));
+            animation: shimmerFlow 3s infinite linear;
+        }
+
+        .checkoutHeader {
+            background: linear-gradient(135deg, var(--nebulaPetal-500), var(--nebulaPetal-700));
+            color: var(--galaxyMilk);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .checkoutHeader::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            animation: cosmicShimmer 3s infinite linear;
+        }
+
+        .checkoutTitle {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .checkoutSubtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 300;
+            opacity: 0.9;
+            position: relative;
+            z-index: 2;
+        }
+
+        .checkoutBody {
+            padding: 2rem;
+            text-align: center;
+            overflow-y: auto;
+            flex: 1;
+            max-height: calc(85vh - 200px);
+        }
+
+        .checkoutIcon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            animation: floatIcon 3s ease-in-out infinite;
+        }
+
+        .checkoutMessage {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            color: var(--nebulaPetal-800);
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        .checkoutMessage.empty {
+            color: var(--nebulaPetal-600);
+            font-style: italic;
+        }
+
+        .checkoutActions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .modalBtn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .modalBtn.primary {
+            background: linear-gradient(135deg, var(--nebulaPetal-500), var(--nebulaPetal-700));
+            color: var(--galaxyMilk);
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.4);
+        }
+
+        .modalBtn.secondary {
+            background: var(--nebulaPetal-100);
+            color: var(--nebulaPetal-700);
+            border: 2px solid var(--nebulaPetal-300);
+        }
+
+        .modalBtn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.5);
+        }
+
+        .modalBtn.primary:hover {
+            background: linear-gradient(135deg, var(--nebulaPetal-600), var(--nebulaPetal-800));
+        }
+
+        .modalBtn.secondary:hover {
+            background: var(--nebulaPetal-200);
+            border-color: var(--nebulaPetal-400);
+        }
+
+        .checkoutDetails {
+            background: var(--nebulaPetal-50);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .detailRow {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--nebulaPetal-200);
+        }
+
+        .detailRow:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .detailLabel {
+            color: var(--nebulaPetal-700);
+            font-weight: 500;
+        }
+
+        .detailValue {
+            color: var(--nebulaPetal-800);
+            font-weight: 600;
+        }
+
+        /* Animations */
+        @keyframes petalDriftWaltz {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 200px 200px, 300px 300px; }
+        }
+
+        @keyframes shimmerEclipse {
+            0%, 100% {
+                background: linear-gradient(90deg, var(--nebulaPetal-700), var(--nebulaPetal-500), var(--nebulaPetal-700));
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+                background-size: 200% 100%;
+                background-position: -200% 0;
+            }
+            50% {
+                background: linear-gradient(90deg, var(--nebulaPetal-700), var(--nebulaPetal-300), var(--nebulaPetal-700));
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+                background-size: 200% 100%;
+                background-position: 200% 0;
+            }
+        }
+
+        @keyframes cosmicBloomPulse {
+            0% { opacity: 0; transform: scale(0.8) translateY(20px); }
+            70% { opacity: 0.7; transform: scale(1.05) translateY(-5px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        @keyframes floatingPetal {
+            0%, 100% { transform: translateY(-12px) scale(1.02) rotate3d(1, 1, 0, 5deg); }
+            25% { transform: translateY(-16px) scale(1.02) rotate3d(1, 1, 0, 6deg); }
+            50% { transform: translateY(-14px) scale(1.02) rotate3d(1, 1, 0, 4deg); }
+            75% { transform: translateY(-15px) scale(1.02) rotate3d(1, 1, 0, 5.5deg); }
+        }
+
+        @keyframes cosmicShimmer {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            50% { transform: translateX(100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+
+        @keyframes spinAdd {
+            0% { transform: translate(-50%, -50%) scale(0) rotate(0deg); }
+            50% { transform: translate(-50%, -50%) scale(1.2) rotate(180deg); }
+            100% { transform: translate(-50%, -50%) scale(1) rotate(360deg); }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 10px 30px rgba(236, 72, 153, 0.5), 0 0 0 3px rgba(255, 255, 255, 0.8); }
+            50% { box-shadow: 0 15px 40px rgba(236, 72, 153, 0.7), 0 0 0 3px rgba(255, 255, 255, 0.9); }
+        }
+
+        @keyframes bounceUp {
+            from { transform: translateY(-8px) scale(1.1); }
+            to { transform: translateY(-12px) scale(1.1); }
+        }
+
+        @keyframes shimmerFlow {
+            0% { background-position: -200px 0; }
+            100% { background-position: 200px 0; }
+        }
+
+        @keyframes floatIcon {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Focus States */
+        .cometPetalBtn:focus,
+        .phoenixQuickAdd:focus,
+        .cosmicControlBtn:focus,
+        .cosmicScrollTop:focus,
+        .cosmicCartBtn:focus {
+            outline: 2px solid var(--nebulaPetal-400);
+            outline-offset: 2px;
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .orbitalPetalDrift { animation: none; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .quantumPetalGrid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+            .galacticBlossomTitle { font-size: 3.5rem; }
+        }
+
+        @media (max-width: 768px) {
+            .quantumPetalGrid { grid-template-columns: repeat(auto-fill, minmax(100%, 1fr)); }
+            .galacticBlossomTitle { font-size: 2.5rem; }
+            .stellarBloomHeader { font-size: 2.2rem; }
+            .cosmicControlPanel { top: 1rem; right: 1rem; }
+            .cosmicScrollTop { bottom: 1rem; right: 1rem; width: 50px; height: 50px; }
+            .cosmicCartBtn { bottom: 1rem; left: 1rem; padding: 0.8rem 1.2rem; font-size: 0.9rem; }
+            .cartModalContent { width: 95%; }
+            .checkoutModalContent { width: 95%; }
+            .checkoutActions { flex-direction: column; }
+            .checkoutTitle { font-size: 2.2rem; }
+            .checkoutBody { 
+                padding: 1.5rem;
+                max-height: calc(85vh - 180px);
+            }
+            .checkoutHeader { padding: 1.5rem; }
+        }
+
+        @media (max-width: 480px) {
+            .galacticBlossomTitle { font-size: 2rem; }
+            .nebulaTagline { font-size: 1rem; }
+            .stellarBloomHeader { font-size: 1.8rem; }
+            .quantumPricing { flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+            .cartItem { flex-direction: column; align-items: flex-start; gap: 1rem; }
+            .cartItemActions { align-self: flex-end; }
+            .checkoutBody { 
+                padding: 1rem;
+                max-height: calc(85vh - 160px);
+            }
+            .checkoutHeader { padding: 1rem; }
+            .checkoutTitle { font-size: 1.8rem; }
+            .checkoutDetails { padding: 1rem; margin: 1rem 0; }
+            .modalBtn { padding: 0.8rem 1.5rem; }
+        }
+          /* Hero Section */
+        .stellarHero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--nebulaPetal-50) 0%, var(--nebulaPetal-100) 100%);
+            overflow: hidden;
+        }
+
+        .cosmicOverlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="petal" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="3" fill="%23FADADD" opacity="0.3"/></pattern></defs><rect width="100" height="100" fill="url(%23petal)"/></svg>');
+            animation: petalDriftWaltz 20s linear infinite;
+        }
+
+        @keyframes petalDriftWaltz {
+            0% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-10px) translateX(10px); }
+            100% { transform: translateY(0) translateX(0); }
+        }
+
+        .galaxyContainer {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .nebulaTitle {
+            font-family: var(--cosmicCursive);
+            font-size: 5rem;
+            color: var(--nebulaPetal-800);
+            text-align: center;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .nebulaTitle::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--nebulaPetal-500), transparent);
+            animation: shimmerEclipse 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmerEclipse {
+            0% { transform: translateX(-100%); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateX(100%); opacity: 0; }
+        }
+
+        .quantumTagline {
+            font-family: var(--quantumSans);
+            font-size: 1.5rem;
+            color: var(--nebulaPetal-700);
+            text-align: center;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        /* Buttons */
+        .cometPetalBtn {
+            font-family: var(--quantumSans);
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 50px;
+            background: var(--nebulaPetal-600);
+            color: var(--starlaceWhite);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: var(--quantumTransition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        .cometPetalBtn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .cometPetalBtn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .cometPetalBtn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--nebulaShadow);
+        }
+
+        .cometPetalBtn:focus {
+            outline: none;
+            box-shadow: var(--cosmicHighlight);
+        }
+
+        .pulsarCTA {
+            font-size: 1.2rem;
+            padding: 15px 35px;
+            animation: cosmicBloomPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes cosmicBloomPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
 
 
 
@@ -1328,24 +2716,10 @@
             <li><a class="dropdown-item" href="single flower.html">White Rose</a></li>
             <li><a class="dropdown-item" href="single flower.html">Daisy</a></li>
               <li><a class="dropdown-item" href="single flower.html">Defodils</a></li>
-            <li><a class="dropdown-item" href="single flower.html">Tulip</a></li>
-            <li><a class="dropdown-item" href="single flower.html">Orchid</a></li>
-             <li><a class="dropdown-item" href="single flower.html">Lavender</a></li>
-              <li><a class="dropdown-item" href="single flower.html"> Bluebell flower</a></li>
-                <li><a class="dropdown-item" href="single flower.html">Iris</a></li>
-
+           
 
             
           </ul>
-        </li>
-          <li class="nav-item">                                     
-
-          <a class="nav-link" href="Flower Basket.html" id="flo1"> Flower Basket</a>
-        </li>
-         
-         <li class="nav-item">                                     
-
-          <a class="nav-link" href="wedding.html" id="box">Wedding</a>
         </li>
         <li class="nav-item dropdown">
           <a class="nav-link " href="ocassion.html" role="button" aria-expanded="false" id="box">
@@ -1353,13 +2727,11 @@
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
             <li><a class="dropdown-item" href="ocassion.html">Birthday</a></li>
-            <li><a class="dropdown-item" href="ocassion.html">Get well soon</a></li>
+             <li><a class="dropdown-item" href="ocassion.html">Wedding</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Father's day</a></li>
               <li><a class="dropdown-item" href="ocassion.html">Christmas</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Mother's day</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Anniversary</a></li>
-             <li><a class="dropdown-item" href="ocassion.html">Eid</a></li>
-              <li><a class="dropdown-item" href="ocassion.html"> Sympathy</a></li>
                 <li><a class="dropdown-item" href="ocassion.html">Congratulations</a></li>
 
 
@@ -1383,6 +2755,218 @@
   </div>
 </nav>                                                     
         </div>
+          <div class="cosmic-wrapper">
+        <!-- Accessibility Control -->
+       
+
+        <!-- Floating Cart Button -->
+        <button class="cosmicCartBtn" aria-label="View your cart">
+            <span>View Cart</span>
+            <span class="cartBadge" id="cartItemCount">0</span>
+        </button>
+
+        <!-- Cart Modal -->
+        <div class="cosmicCartModal" id="cartModal">
+            <div class="cartModalContent">
+                <div class="cartHeader">
+                    <h2>Cosmic Cart</h2>
+                    <button class="closeCartBtn" id="closeCartBtn" aria-label="Close cart">✕</button>
+                </div>
+                <div class="cartItems" id="cartItems">
+                    <!-- Cart items will be dynamically added here -->
+                    <div class="emptyCart">
+                        <div class="emptyCartIcon">🌌</div>
+                        <p>Your cosmic cart is empty</p>
+                        <p>Add some stellar bouquets to begin your journey</p>
+                    </div>
+                </div>
+                <div class="cartSummary" id="cartSummary" style="display: none;">
+                    <div class="summaryRow">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">$0.00</span>
+                    </div>
+                    <div class="summaryRow">
+                        <span>Shipping</span>
+                        <span id="cartShipping">$9.99</span>
+                    </div>
+                    <div class="summaryRow summaryTotal">
+                        <span>Total</span>
+                        <span id="cartTotal">$0.00</span>
+                    </div>
+                    <button class="checkoutBtn" id="proceedToCheckout">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Checkout Modal -->
+        <div class="cosmicCheckoutModal" id="checkoutModal">
+            <div class="checkoutModalContent">
+                <div class="checkoutHeader">
+                    <h2 class="checkoutTitle">Cosmic Checkout</h2>
+                    <p class="checkoutSubtitle">Your journey to floral paradise</p>
+                </div>
+                <div class="checkoutBody" id="checkoutBody">
+                    <!-- Content will be dynamically populated -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Header / Hero Section -->
+       <!-- Hero Section -->
+    <header class="stellarHero">
+        <div class="cosmicOverlay"></div>
+        <div class="galaxyContainer">
+            <h1 class="nebulaTitle">Petal Paradise</h1>
+            <p class="quantumTagline">Where cosmic elegance meets earthly beauty</p>
+            <button class="cometPetalBtn pulsarCTA" aria-label="Explore our bouquets">Discover Bouquets</button>
+        </div>
+    </header>
+        <main class="quantumFloralUniverse">
+            <!-- Section 1: Rose Nebula -->
+            <section id="roseNebulaSector" class="cosmicFloralSector">
+                <h2 class="stellarBloomHeader">Birthday Blessings</h2>
+                <div class="quantumPetalGrid">
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="brtg.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blooming Birthday</h3><p class="stellarDescription">soft blushing flower symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Blooming Birthday" data-price="89.99" aria-label="Add Blooming Birthday to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bea.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blush Bueaty</h3><p class="stellarDescription">Soft pink roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blush Bueaty" data-price="79.99" aria-label="Add Blush Bueaty to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="caky.jpg.webp" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Joy</h3><p class="stellarDescription">Blooming flowers symbolizing eternal joy</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Joy" data-price="89.99" aria-label="Add Eternal Joy to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="piba.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blush Galaxy</h3><p class="stellarDescription">Soft pink roses premium arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blush Galaxy" data-price="79.99" aria-label="Add Blush Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="foamy.jpg.webp" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Endless Bueaty</h3><p class="stellarDescription"> Flower box symbolizing endless joy</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Endless Bueaty" data-price="89.99" aria-label="Add Endless Bueaty to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="ulat.jpg.webp" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">blushing Petals</h3><p class="stellarDescription">Soft pink roses premium collection</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="blushing Petals" data-price="79.99" aria-label="Add blushing Petals to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bavee.jpg.webp" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Lovely Moments</h3><p class="stellarDescription">Box of memories of momentus moments</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Lovely Moments" data-price="89.99" aria-label="Add Lovely Moments to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="cumbi.jpg.png" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blooming Galaxy</h3><p class="stellarDescription">red roses and soft pink roses premium box</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blooming Galaxy" data-price="79.99" aria-label="Add Blooming Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="flapk.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Blush</h3><p class="stellarDescription">Deep lovely red roses symbolizing love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Blush" data-price="89.99" aria-label="Add Eternal Blush to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bbj.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Vibrant Galaxy</h3><p class="stellarDescription">Soft vibrant flowers in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Vibrant Galaxy" data-price="79.99" aria-label="Add Vibrant Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="nebula.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Premium Collection</h3><p class="stellarDescription">Floral arrangements symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Premium Collection" data-price="89.99" aria-label="Add Premium Collection to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="fak.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blush Galaxy</h3><p class="stellarDescription">Vibrant roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blush Galaxy" data-price="79.99" aria-label="Add Blush Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bpl.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Blossom</h3><p class="stellarDescription">Deep red roses symbolizing eternal joy</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Blossom" data-price="89.99" aria-label="Add Eternal Blossom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="ribow.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blushing Bueaty</h3><p class="stellarDescription">Soft pink roses premium arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blushing Bueaty" data-price="79.99" aria-label="Add Blushing Bueaty to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mera.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Premium Bloom</h3><p class="stellarDescription">Soft blushing flowers symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Premium Bloom" data-price="89.99" aria-label="Add Premium Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                   
+                    <!-- Additional cards... -->
+                </div>
+            </section>
+               <!-- Section 2: Rose Nebula -->
+            <section id="roseNebulaSector" class="cosmicFloralSector">
+                <h2 class="stellarBloomHeader">Lovely Anniversary</h2>
+                <div class="quantumPetalGrid">
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="confess.jpg.jfif" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Love</h3><p class="stellarDescription">Deep red roses symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Love" data-price="89.99" aria-label="Add Eternal Love to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="jafir.jpg.jfif" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blush Galaxy</h3><p class="stellarDescription">Deep red roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blush Galaxy" data-price="79.99" aria-label="Add Blush Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="cider.jpg.jfif" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Endless Love</h3><p class="stellarDescription">Deep red roses premium collection</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Endless Love" data-price="89.99" aria-label="Add Endless Love to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="faram.jpg.jfif" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blushing Love</h3><p class="stellarDescription">Soft pink roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blushing Love" data-price="79.99" aria-label="Add Blushing Love to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="log.jpg.jfif" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blooming Love</h3><p class="stellarDescription">Soft blushing flowers symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Blooming Love" data-price="89.99" aria-label="Add Blooming Love to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="peah.jpg.jfif" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Premium Love</h3><p class="stellarDescription">Deep red roses in premium arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Premium Love" data-price="79.99" aria-label="Add Premium Love to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bmale.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Celebrations</h3><p class="stellarDescription">Premium roses for eternal celebrations</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Celebrations" data-price="89.99" aria-label="Add Eternal Celebrations to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="sukoo.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Floral Galaxy</h3><p class="stellarDescription">Blooming roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Floral Galaxy" data-price="79.99" aria-label="Add Floral Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="beema.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Bloom</h3><p class="stellarDescription">Deep red roses symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Bloom" data-price="89.99" aria-label="Add Eternal Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="srma.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Golden Galaxy</h3><p class="stellarDescription">Soft roses with ferrero for your love</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Golden Galaxy" data-price="79.99" aria-label="Add Golden Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="promisa.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Rosy Crimson</h3><p class="stellarDescription">Deep red roses symbolizing blushing love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Rosy Crimson" data-price="89.99" aria-label="Add Rosy Crimson to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="primra.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Pastel Galaxy</h3><p class="stellarDescription">Soft pink and red roses premium collection</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Pastel Galaxy" data-price="79.99" aria-label="Add Pastel Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="promisia.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Pure Love</h3><p class="stellarDescription">lillies and roses premium collection</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Pure Love" data-price="89.99" aria-label="Add Pure Love to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="frka.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Aesthetic Love</h3><p class="stellarDescription">Asthetic roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Aesthetic Love" data-price="79.99" aria-label="Add Aesthetic Love to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mitikal.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blooming Crimson</h3><p class="stellarDescription">Deep red roses premium collection</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Blooming Crimson" data-price="89.99" aria-label="Add Blooming Crimson to cart"><span>Quick Add</span></button></div></div></article>
+                   
+                    <!-- Additional cards... -->
+                </div>
+            </section>
+             <!-- Section 3: Rose Nebula -->
+            <section id="roseNebulaSector" class="cosmicFloralSector">
+                <h2 class="stellarBloomHeader">Blooming Weddings</h2>
+                <div class="quantumPetalGrid">
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="calisda.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Wedding Bloom</h3><p class="stellarDescription">Deep red roses symbolizing new life</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Wedding Bloom" data-price="89.99" aria-label="Add Wedding Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="joki.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blush Galaxy</h3><p class="stellarDescription">Soft blushing roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blush Galaxy" data-price="79.99" aria-label="Add Blush Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="brit.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Memories</h3><p class="stellarDescription">Deep red roses symbolizing momentus start</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Memories" data-price="89.99" aria-label="Add Eternal Memories to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="colif.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blooming Galaxy</h3><p class="stellarDescription">Premium roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blooming Galaxy" data-price="79.99" aria-label="Add Blooming Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="sompa.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Blush</h3><p class="stellarDescription">Deep red roses symbolizing eternal moments</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Blush" data-price="89.99" aria-label="Add Eternal Blush to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="grt.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blush Galaxy</h3><p class="stellarDescription">Soft pink roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Blush Galaxy" data-price="79.99" aria-label="Add Blush Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="stha.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Blushing pink</h3><p class="stellarDescription">Blushing roses symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Blushing pink" data-price="89.99" aria-label="Add Blushing pink to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="gmar.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Premium Galaxy</h3><p class="stellarDescription">Deep red roses premium arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Premium Galaxy" data-price="79.99" aria-label="Add Premium Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mjk.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Blossom</h3><p class="stellarDescription">Soft blushing flowers symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Blossom" data-price="89.99" aria-label="Add Eternal Blossom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="gomen.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Soft Blush</h3><p class="stellarDescription">Blooming roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Soft Blush" data-price="79.99" aria-label="Add Soft Blush to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="gha.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Premium Blush</h3><p class="stellarDescription">soft pink flowers symbolizing eternal bloom</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Premium Blush" data-price="89.99" aria-label="Add Premium Blush to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bleem.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Aesthetic Blush</h3><p class="stellarDescription">Soft pink roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Aesthetic Blush" data-price="79.99" aria-label="Add Aesthetic Blush to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="ginga.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Eternal Love</h3><p class="stellarDescription">Soft roses symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Eternal Love" data-price="89.99" aria-label="Add Eternal Love to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mklop.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Celestial Galaxy</h3><p class="stellarDescription">Deep red roses in celestial arrangement</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Celestial Galaxy" data-price="79.99" aria-label="Add Celestial Galaxy to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="lopk.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Deep Blush</h3><p class="stellarDescription">Deep red roses symbolizing eternal love</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Deep Blush" data-price="89.99" aria-label="Add Deep Blush to cart"><span>Quick Add</span></button></div></div></article>
+                   
+                    <!-- Additional cards... -->
+                </div>
+            </section>
+               <!-- Section 4: Rose Nebula -->
+            <section id="roseNebulaSector" class="cosmicFloralSector">
+                <h2 class="stellarBloomHeader">Mother's Day</h2>
+                <div class="quantumPetalGrid">
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mumk.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Heart Bloom</h3><p class="stellarDescription">A mother's love blossoms with endless care.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Heart Bloom" data-price="89.99" aria-label="Add Heart Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="feap.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Forever Bloom</h3><p class="stellarDescription">Love that never fades, just like her care.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Forever Bloom" data-price="79.99" aria-label="Add Forever Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kooj.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Sweet Soul</h3><p class="stellarDescription">Captures her kindness and nurturing heart.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Sweet Soul" data-price="89.99" aria-label="Add Sweet Soul to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kiof.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Endless Love</h3><p class="stellarDescription">A timeless expression of a mother's affection.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Endless Love" data-price="79.99" aria-label="Add Endless Love to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="imkj.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Gentle Strength</h3><p class="stellarDescription">Soft yet powerful — just like moms.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Gentle Strength" data-price="89.99" aria-label="Add Gentle Strength to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="golk.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Golden Touch</h3><p class="stellarDescription">She turns every ordinary day into magic.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Golden Touch" data-price="79.99" aria-label="Add Golden Touch to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="sdkl.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Love Grown</h3><p class="stellarDescription">Represents love nurtured over time.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Love Grown" data-price="89.99" aria-label="Add ELove Grown to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="banzuk.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Pure Grace</h3><p class="stellarDescription">Reflects a mom's elegant, gentle nature.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Pure Grace" data-price="79.99" aria-label="Add Pure Grace to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kulpua.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">True Beauty</h3><p class="stellarDescription">Her inner glow outshines every lovely petal.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="True Beauty" data-price="89.99" aria-label="Add True Beauty to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="dara.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Grace Bloom</h3><p class="stellarDescription">Her elegance blossoms in every moment.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Grace Bloom" data-price="79.99" aria-label="Add Grace Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="showd.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Tender Touch</h3><p class="stellarDescription">Comfort lives within her gentle hands.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Tender Touch" data-price="89.99" aria-label="Add Tender Touch to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="tentea.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Bloom Bright</h3><p class="stellarDescription">Her joy lights up life's every corner.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Bloom Bright" data-price="79.99" aria-label="Add Bloom Bright to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="chgala.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Timeless Bond</h3><p class="stellarDescription">Unbreakable love connects hearts through every season.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Timeless Bond" data-price="89.99" aria-label="Add Timeless Bond to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="purema.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Warm Light</h3><p class="stellarDescription">Her presence brightens hearts and every room.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Warm Light" data-price="79.99" aria-label="Add Warm Light to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="redalm.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Pure Heart</h3><p class="stellarDescription">Love flows freely, selfless and endlessly giving.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Pure Heart" data-price="89.99" aria-label="Add Pure Heart to cart"><span>Quick Add</span></button></div></div></article>
+                   
+                    <!-- Additional cards... -->
+                </div>
+            </section>
+               <!-- Section 5: Rose Nebula -->
+            <section id="roseNebulaSector" class="cosmicFloralSector">
+                <h2 class="stellarBloomHeader">Christmas</h2>
+                <div class="quantumPetalGrid">
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mima.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Merry Bloom</h3><p class="stellarDescription">Joy and blossoms wrapped in festive cheer.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Merry Bloom" data-price="89.99" aria-label="Add Merry Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bimaata.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Winter Grace</h3><p class="stellarDescription">Elegant beauty glowing through frosty days.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Winter Grace" data-price="79.99" aria-label="Add Winter Grace to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bimafia.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Silent Spark</h3><p class="stellarDescription">Calm warmth shining in quiet celebration.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Silent Spark" data-price="89.99" aria-label="Add Silent Spark to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="simpljistic.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Crimson Cheer</h3><p class="stellarDescription">Bright red blooms spreading Christmas joy.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Crimson Cheer" data-price="79.99" aria-label="Add Crimson Cheer to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="tiktik.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Golden Glow</h3><p class="stellarDescription">Radiant blooms echoing holiday lights.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Golden Glow" data-price="89.99" aria-label="Add Golden Glow to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="biljak.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Frost Kiss</h3><p class="stellarDescription">Soft petals touched by winter's magic.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Frost Kiss" data-price="79.99" aria-label="Add Frost Kiss to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="makaji.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Holly Heart</h3><p class="stellarDescription">Festive love wrapped in blushing charm.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Holly Heart" data-price="89.99" aria-label="Add Holly Heart to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="milkop.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Star Shine</h3><p class="stellarDescription">Flowers sparkling like guiding light.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Star Shine" data-price="79.99" aria-label="Add Star Shine to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mokkimia.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Peace Petal</h3><p class="stellarDescription">Gentle reminder of calm Christmas spirit.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Peace Petal" data-price="89.99" aria-label="Add Peace Petal to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="fatata.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Joy Wrapped</h3><p class="stellarDescription">Love bundled in petals and ribbons.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Joy Wrapped" data-price="79.99" aria-label="Add Joy Wrapped to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="pinkmink.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Bright Wish</h3><p class="stellarDescription">Hope blooms this festive season.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Bright Wish" data-price="89.99" aria-label="Add Bright Wish to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="fozy.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Scarlet Dream</h3><p class="stellarDescription">Red blooms whisper warmth through winter air.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Scarlet Dream" data-price="79.99" aria-label="Add Scarlet Dream to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="wfghi.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Pure Noel</h3><p class="stellarDescription">Classic charm with a tender Christmas soul.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Pure Noel" data-price="89.99" aria-label="Add Pure Noel to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="moolpi.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Festive Bloom</h3><p class="stellarDescription">Nature's joy dressed in Christmas delight.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Festive Bloom" data-price="79.99" aria-label="Add Festive Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mikaashi.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Velvet Glow</h3><p class="stellarDescription">Warm, rich blooms shining with love.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Velvet Glow" data-price="89.99" aria-label="Add Velvet Glow to cart"><span>Quick Add</span></button></div></div></article>
+                   
+                    <!-- Additional cards... -->
+                </div>
+            </section>
+               <!-- Section 6: Rose Nebula -->
+            <section id="roseNebulaSector" class="cosmicFloralSector">
+                <h2 class="stellarBloomHeader">Congractulations</h2>
+                <div class="quantumPetalGrid">
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="papaja.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Bloom Rise</h3><p class="stellarDescription">Success blossoming with well-earned pride.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Bloom Rise" data-price="89.99" aria-label="Add Bloom Rise to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="yutu.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Proud Bloom</h3><p class="stellarDescription">Celebrating success with joyful blossoms.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Proud Bloom" data-price="79.99" aria-label="Add Proud Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="wesder.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Shining Moment</h3><p class="stellarDescription">Flowers honoring your bright achievement.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Shining Moment" data-price="89.99" aria-label="Add Shining Moment to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kolkol.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Golden Cheers</h3><p class="stellarDescription">Radiant blooms echoing joyful celebration.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Golden Cheers" data-price="79.99" aria-label="Add Golden Cheers to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="bakbak.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Victory Bloom</h3><p class="stellarDescription">Triumph beautifully expressed through petals.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Victory Bloom" data-price="89.99" aria-label="Add Victory Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kuchbn.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Pure Pride</h3><p class="stellarDescription">A floral salute to your hard work.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Pure Pride" data-price="79.99" aria-label="Add Pure Pride to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kokolo.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Bright Path</h3><p class="stellarDescription">Flowers marking your journey of success.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Bright Path" data-price="89.99" aria-label="Add Bright Path to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="oplikolpi.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Joy Blossom</h3><p class="stellarDescription">Happiness blooms with your great accomplishment.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Joy Blossom" data-price="79.99" aria-label="Add Joy Blossom to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="kioplo.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">True Triumph</h3><p class="stellarDescription">Nature's way to celebrate your victory.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="True Triumph" data-price="89.99" aria-label="Add True Triumph to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="enroma.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Dream Bloom</h3><p class="stellarDescription">Flowers symbolizing goals beautifully achieved.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Dream Bloom" data-price="79.99" aria-label="Add Dream Bloom to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="gglopp.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Grace Win</h3><p class="stellarDescription">Elegant blooms for your shining success.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Grace Win" data-price="89.99" aria-label="Add Grace Win to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="milkjio.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Bloom Bravo</h3><p class="stellarDescription">A floral applause for your achievement.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Bloom Bravo" data-price="79.99" aria-label="Add Bloom Bravo to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="lkopi.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Sweet Success</h3><p class="stellarDescription">Joyful blooms for your proud moment.</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Sweet Success" data-price="89.99" aria-label="Add Sweet Success to cart"><span>Quick Add</span></button></div></div></article>
+                    <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="roopia.jpg.jpg" alt="Blush Galaxy Rose Arrangement" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Bloom Burst</h3><p class="stellarDescription">Happiness bursting forth in celebration.</p><div class="quantumPricing"><span class="cosmicPriceTag">$79.99</span><button class="phoenixQuickAdd" data-product="Bloom Burst" data-price="79.99" aria-label="Add Bloom Burst to cart"><span>Quick Add</span></button></div></div></article>
+                      <article class="orbPetalCard"><div class="cosmicImageContainer"><img src="mkjpuppu.jpg.jpg" alt="Eternal Crimson Rose Bouquet" loading="lazy" class="quantumFloralImage"></div><div class="nebulaCardContent"><h3 class="cosmicBloomTitle">Proud Petal</h3><p class="stellarDescription">Every petal whispers, “Well done!”</p><div class="quantumPricing"><span class="cosmicPriceTag">$89.99</span><button class="phoenixQuickAdd" data-product="Proud Petal" data-price="89.99" aria-label="Add Proud Petal to cart"><span>Quick Add</span></button></div></div></article>
+                   
+                    <!-- Additional cards... -->
+                </div>
+            </section>
+            
+            
+        </main>
+
+      
+    </div>
+
  <!-- ---------- HTML STRUCTURE ---------- -->
 
 <footer id="florp-footer" class="ziggly">
@@ -1520,22 +3104,13 @@
       "white rose": "single flower.html",
        "daisy": "single flower.html",
         "defodils": "single flower.html",
-         "tulip": "single flower.html",
-          "orchid": "single flower.html",
-           "lavender": "single flower.html",
-            "Bluebell": "single flower.html",
-             "iris": "single flower.html",
-    "flower basket": "Flower Basket.html",
-    "wedding": "wedding.html",
+    "wedding": "ocassion.html",
     "ocassion": "ocassion.html",
     "birthday": "ocassion.html",
-    "get well soon": "ocassion.html",
-     "christmas": "ocassion.html",
+    "christmas": "ocassion.html",
       "mother day": "ocassion.html",
        "father day": "ocassion.html",
         "anniversary": "ocassion.html",
-         "eid": "ocassion.html",
-          "sympathy": "ocassion.html",
            "congractulation": "ocassion.html",
 
     
@@ -1660,6 +3235,296 @@
     setTimeout(() => swirlBloomBackdrop.style.display = 'none', 600);
   }
   setTimeout(() => swirlBloom_closeModal(), 5000);
+      // Cart functionality
+        let cart = [];
+        const cartModal = document.getElementById('cartModal');
+        const cartItems = document.getElementById('cartItems');
+        const cartSummary = document.getElementById('cartSummary');
+        const cartItemCount = document.getElementById('cartItemCount');
+        const cartSubtotal = document.getElementById('cartSubtotal');
+        const cartTotal = document.getElementById('cartTotal');
+        const cosmicCartBtn = document.querySelector('.cosmicCartBtn');
+        const closeCartBtn = document.getElementById('closeCartBtn');
+        const proceedToCheckoutBtn = document.getElementById('proceedToCheckout');
+        const checkoutModal = document.getElementById('checkoutModal');
+        const checkoutBody = document.getElementById('checkoutBody');
+
+        // Add to cart functionality
+        document.querySelectorAll('.phoenixQuickAdd').forEach(button => {
+            button.addEventListener('click', function() {
+                const product = this.getAttribute('data-product');
+                const price = parseFloat(this.getAttribute('data-price'));
+                const image = this.closest('.orbPetalCard').querySelector('.quantumFloralImage').src;
+                
+                addToCart(product, price, image);
+                
+                // Visual feedback
+                const originalText = this.querySelector('span').textContent;
+                this.querySelector('span').textContent = 'Added!';
+                this.style.background = 'var(--nebulaPetal-600)';
+                setTimeout(() => {
+                    this.querySelector('span').textContent = originalText;
+                    this.style.background = '';
+                }, 1500);
+            });
+        });
+
+        function addToCart(product, price, image) {
+            const existingItem = cart.find(item => item.product === product);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    product,
+                    price,
+                    image,
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+        }
+
+        function updateCart() {
+            // Update cart count
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartItemCount.textContent = totalItems;
+            
+            // Update cart modal
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<div class="emptyCart"><div class="emptyCartIcon">🌌</div><p>Your cosmic cart is empty</p><p>Add some stellar bouquets to begin your journey</p></div>';
+                cartSummary.style.display = 'none';
+            } else {
+                cartItems.innerHTML = '';
+                cart.forEach((item, index) => {
+                    const cartItem = document.createElement('div');
+                    cartItem.className = 'cartItem';
+                    cartItem.innerHTML = `
+                        <img src="${item.image}" alt="${item.product}" class="cartItemImage">
+                        <div class="cartItemDetails">
+                            <div class="cartItemName">${item.product}</div>
+                            <div class="cartItemPrice">$${item.price.toFixed(2)}</div>
+                        </div>
+                        <div class="cartItemActions">
+                            <button class="quantityBtn" onclick="decreaseQuantity(${index})">-</button>
+                            <span class="itemQuantity">${item.quantity}</span>
+                            <button class="quantityBtn" onclick="increaseQuantity(${index})">+</button>
+                            <button class="removeItemBtn" onclick="removeFromCart(${index})">Remove</button>
+                        </div>
+                    `;
+                    cartItems.appendChild(cartItem);
+                });
+                cartSummary.style.display = 'block';
+                
+                // Update totals
+                const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                const shipping = 9.99;
+                const total = subtotal + shipping;
+                
+                cartSubtotal.textContent = `$${subtotal.toFixed(2)}`;
+                cartTotal.textContent = `$${total.toFixed(2)}`;
+            }
+        }
+
+        function increaseQuantity(index) {
+            cart[index].quantity += 1;
+            updateCart();
+        }
+
+        function decreaseQuantity(index) {
+            if (cart[index].quantity > 1) {
+                cart[index].quantity -= 1;
+            } else {
+                cart.splice(index, 1);
+            }
+            updateCart();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCart();
+        }
+
+        // Cart modal functionality
+        cosmicCartBtn.addEventListener('click', () => {
+            cartModal.classList.add('celestialReveal');
+        });
+
+        closeCartBtn.addEventListener('click', () => {
+            cartModal.classList.remove('celestialReveal');
+        });
+
+        cartModal.addEventListener('click', (e) => {
+            if (e.target === cartModal) {
+                cartModal.classList.remove('celestialReveal');
+            }
+        });
+
+        // Checkout functionality
+        proceedToCheckoutBtn.addEventListener('click', () => {
+            cartModal.classList.remove('celestialReveal');
+            showCheckoutModal();
+        });
+
+        function showCheckoutModal() {
+            if (cart.length === 0) {
+                // Empty cart modal
+                checkoutBody.innerHTML = `
+                    <div class="checkoutIcon">🌌</div>
+                    <p class="checkoutMessage empty">Your cosmic journey awaits! Explore our stellar collection and fill your cart with celestial beauty.</p>
+                    <div class="checkoutActions">
+                        <button class="modalBtn secondary" onclick="closeCheckoutModal()">Continue Browsing</button>
+                        <button class="modalBtn primary" onclick="closeCheckoutModalAndOpenCart()">View Collections</button>
+                    </div>
+                `;
+            } else {
+                // Cart with items modal
+                const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                const shipping = 9.99;
+                const total = subtotal + shipping;
+                const itemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+                checkoutBody.innerHTML = `
+                    <div class="checkoutIcon">✨</div>
+                    <p class="checkoutMessage">Your cosmic order is ready to bloom! We'll prepare your ${itemCount} stellar item${itemCount > 1 ? 's' : ''} with celestial care.</p>
+                    
+                    <div class="checkoutDetails">
+                        <div class="detailRow">
+                            <span class="detailLabel">Items</span>
+                            <span class="detailValue">${itemCount}</span>
+                        </div>
+                        <div class="detailRow">
+                            <span class="detailLabel">Subtotal</span>
+                            <span class="detailValue">$${subtotal.toFixed(2)}</span>
+                        </div>
+                        <div class="detailRow">
+                            <span class="detailLabel">Shipping</span>
+                            <span class="detailValue">$${shipping.toFixed(2)}</span>
+                        </div>
+                        <div class="detailRow">
+                            <span class="detailLabel">Total</span>
+                            <span class="detailValue">$${total.toFixed(2)}</span>
+                        </div>
+                    </div>
+
+                    <div class="checkoutActions">
+                        <button class="modalBtn primary" onclick="processOrder()">Complete Order</button>
+                        <button class="modalBtn secondary" onclick="closeCheckoutModal()">Continue Shopping</button>
+                    </div>
+                `;
+            }
+            
+            checkoutModal.classList.add('stellarReveal');
+        }
+
+        function closeCheckoutModal() {
+            checkoutModal.classList.remove('stellarReveal');
+        }
+
+        function closeCheckoutModalAndOpenCart() {
+            checkoutModal.classList.remove('stellarReveal');
+            setTimeout(() => {
+                cartModal.classList.add('celestialReveal');
+            }, 300);
+        }
+
+        function processOrder() {
+            // Simulate order processing
+            checkoutBody.innerHTML = `
+                <div class="checkoutIcon">🌠</div>
+                <p class="checkoutMessage">Your cosmic order is being prepared with starlight precision! You'll receive a confirmation email shortly.</p>
+                <div class="checkoutActions">
+                    <button class="modalBtn primary" onclick="completeOrder()">Thank You</button>
+                </div>
+            `;
+        }
+
+        function completeOrder() {
+            cart = [];
+            updateCart();
+            closeCheckoutModal();
+        }
+
+        checkoutModal.addEventListener('click', (e) => {
+            if (e.target === checkoutModal) {
+                closeCheckoutModal();
+            }
+        });
+
+        // Existing functionality
+        const nebulaPortal = document.querySelector('.cosmicScrollTop');
+        const quantumSectors = document.querySelectorAll('.cosmicFloralSector');
+        const orbitalCards = document.querySelectorAll('.orbPetalCard');
+        const xenonAnimationToggle = document.getElementById('nebulaAnimationToggle');
+        let cosmicAnimationsEnabled = true;
+
+        const quantumObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('quantumReveal');
+                    const stellarCards = entry.target.querySelectorAll('.orbPetalCard');
+                    stellarCards.forEach((card, index) => {
+                        setTimeout(() => {
+                            card.classList.add('quantumBloom');
+                        }, index * 100);
+                    });
+                }
+            });
+        }, { threshold: 0.1 });
+
+        quantumSectors.forEach(sector => {
+            quantumObserver.observe(sector);
+        });
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                nebulaPortal.classList.add('celestialReveal');
+            } else {
+                nebulaPortal.classList.remove('celestialReveal');
+            }
+        });
+
+        nebulaPortal.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        xenonAnimationToggle.addEventListener('click', () => {
+            cosmicAnimationsEnabled = !cosmicAnimationsEnabled;
+            document.documentElement.style.setProperty('--animation-state', cosmicAnimationsEnabled ? 'running' : 'paused');
+            if (cosmicAnimationsEnabled) {
+                xenonAnimationToggle.innerHTML = '<span class="cosmicControlIcon">🌀</span>';
+                xenonAnimationToggle.setAttribute('aria-label', 'Disable animations');
+            } else {
+                xenonAnimationToggle.innerHTML = '<span class="cosmicControlIcon">⏸</span>';
+                xenonAnimationToggle.setAttribute('aria-label', 'Enable animations');
+            }
+        });
+
+        orbitalCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                if (!cosmicAnimationsEnabled) return;
+                const cardRect = card.getBoundingClientRect();
+                const cardCenterX = cardRect.left + cardRect.width / 2;
+                const cardCenterY = cardRect.top + cardRect.height / 2;
+                const mouseX = e.clientX - cardCenterX;
+                const mouseY = e.clientY - cardCenterY;
+                const rotateX = (mouseY / cardRect.height) * -10;
+                const rotateY = (mouseX / cardRect.width) * 10;
+                card.style.transform = `translateY(-12px) scale(1.02) rotate3d(1, 1, 0, 5deg) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(-12px) scale(1.02) rotate3d(1, 1, 0, 5deg)';
+            });
+        });
+
+        document.querySelector('.cometPetalBtn').addEventListener('click', () => {
+            document.querySelector('#roseNebulaSector').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        });
+
   </script>
 
 

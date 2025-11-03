@@ -1,20 +1,201 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
- <style>
- @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
    @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap'); 
      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Nunito:wght@400;600&display=swap');
+        
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500&display=swap');
+  /* 🌸 Search Wrapper */
+.loapSearchWrapper_001 {
+  position: relative; /* ✅ key point for proper positioning */
+  width: auto;
+  max-width: 100%;
+}
 
-   *{
+/* 🌿 Search Input */
+#navinp {
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  height: auto;
+  width: 100%; /* ✅ make it responsive */
+  max-width: 100%;
+  box-shadow: 10px 5px 10px 5px rgba(0, 0, 0, 0.2);
+  border: 2px solid white;
+  background: linear-gradient(to right, #ff1493, #ffabe0);
+  color: white;
+  padding: 10px 15px;
+}
+
+/* 🌷 Suggestion Box */
+.loapSuggestionBox_001 {
+  position: absolute;
+  top: 100%; /* appears directly below the input */
+  left: 0;
+  width: 100%; /* ✅ matches #navinp width */
+  background: linear-gradient(135deg, #ffe6eb 0%, #ffd6e0 50%, #ffc2d1 100%);
+  border: 1px solid #ddd;
+  border-radius: 0 0 8px 8px;
+  z-index: 999;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 🌼 Suggestion Items */
+.loapSuggestionItem_001 {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #EC167F;
+  transition: background 0.2s ease;
+}
+
+.loapSuggestionItem_001:hover {
+  background: #EC167F;
+  color: white;
+}
+
+
+/* 🌸 Color Palette */
+:root {
+  --roseLight: #ffe6ef;
+  --roseBase: #ffc2d6;
+  --roseDeep: #e75480;   /* deeper contrast pink for text */
+  --roseAccent: #ff7aa2;
+  --pureWhite: #fff8fa;
+  --auraSoft: rgba(255, 182, 193, 0.55);
+}
+
+/* 🌺 Overlay */
+#celestialRosePortal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, rgba(255, 192, 203, 0.35), rgba(255, 230, 240, 0.15));
+  backdrop-filter: blur(12px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+  z-index: 9999;
+}
+
+#celestialRosePortal.showAura {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* 🌸 Modal Container */
+#petalAuroraSanctum {
+  position: relative;
+  background: linear-gradient(155deg, var(--pureWhite), var(--roseLight));
+  border-radius: 38px;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  width: 90%;
+  max-width: 480px;
+  box-shadow: 0 10px 40px var(--auraSoft), inset 0 0 18px rgba(255, 255, 255, 0.25);
+  transform: scale(0.85) translateY(20px);
+  animation: petalRise 1.2s ease forwards;
+  overflow: hidden;
+}
+
+/* 🌷 Entry Animation */
+@keyframes petalRise {
+  0% { opacity: 0; transform: scale(0.75) translateY(40px); filter: blur(6px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+}
+
+/* 🌺 Heading (Cursive, More Contrast) */
+#petalAuroraSanctum h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  font-weight: 400;
+  background: linear-gradient(to right, var(--roseDeep), var(--roseAccent), var(--roseBase));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.7rem;
+  letter-spacing: 1px;
+  text-shadow: 0 0 15px rgba(255, 105, 135, 0.35);
+}
+
+/* 🌼 Paragraph Text — Rich Rose */
+#petalAuroraSanctum p {
+  font-family: 'Poppins', sans-serif;
+  color: var(--roseDeep);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  opacity: 0.95;
+}
+
+/* 🌸 Floating Glow Orbs */
+.glowOrb {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  background: radial-gradient(circle, var(--roseAccent), transparent);
+  opacity: 0.25;
+  border-radius: 50%;
+  animation: glowFloat 8s infinite ease-in-out;
+}
+.glowOrb:nth-child(3) { top: -35px; left: -40px; animation-delay: 0s; }
+.glowOrb:nth-child(4) { bottom: -45px; right: -35px; animation-delay: 1.8s; }
+
+@keyframes glowFloat {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.3; }
+  50% { transform: translateY(-25px) scale(1.2); opacity: 0.55; }
+}
+
+/* 🌺 Close Button */
+#petalExitCharm {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  background: linear-gradient(145deg, var(--roseAccent), var(--roseDeep));
+  color: var(--pureWhite);
+  border: none;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255, 105, 135, 0.6);
+  transition: all 0.4s ease;
+}
+
+#petalExitCharm:hover {
+  transform: rotate(360deg) scale(1.15);
+  background: linear-gradient(145deg, var(--roseDeep), var(--roseAccent));
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.8);
+}
+
+/* 🌸 Exit Fade */
+.fadeAwayAura {
+  animation: petalFade 0.6s forwards ease;
+}
+
+@keyframes petalFade {
+  to {
+    opacity: 0;
+    transform: scale(0.9) translateY(25px);
+  }
+}
+         *{
         margin: 0;
         padding: 0;
         box-sizing: border-box;
@@ -297,7 +478,7 @@
     align-items: center;
      border-radius: 50px;
     height: auto;
-    width: 100%;
+    max-width: 100%;
     width: auto;
     /* max-width: 40px; */
     align-content: center;
@@ -305,9 +486,10 @@
          border: 2px solid white;
        background: linear-gradient(to right, #ff1493, #ffabe0);
       outline: none;
+      color: white;
   }
   #navinp:focus{
-        border-color: white;
+         border-color: white;
   outline: none;
    background: #f14a9b;
   box-shadow: 0 0 10px #ff66b2aa;
@@ -384,6 +566,1373 @@
   visibility: hidden;
   transition: opacity 0.3s ease;
 }
+        :root {
+            --rose-pink: #e75480;
+            --blush: #f8c8dc;
+            --baby-pink: #fddde6;
+            --fuchsia: #ff69b4;
+            --dusty-rose: #d8a7b1;
+            --cream: #fff5ee;
+            --white: #ffffff;
+            --petal-shadow: 0 4px 15px rgba(231, 84, 128, 0.2);
+            --bloom-glow: 0 0 20px rgba(255, 182, 193, 0.6);
+            --sale-accent: #ff8fab;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .floral-container {
+            width: 100% !important;
+  max-width: none !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+            margin: 0 auto;
+            overflow-x: hidden;
+            font-family: 'Poppins', sans-serif;
+            color: var(--rose-pink);
+            background: linear-gradient(to bottom, var(--baby-pink), var(--cream));
+        }
+
+        /* Floating Cart Button - White */
+        .floating-cart-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--white);
+            color: var(--rose-pink);
+            border: none;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--petal-shadow);
+            z-index: 999;
+            transition: all 0.4s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .floating-cart-button:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: var(--bloom-glow);
+        }
+
+        .floating-cart-icon {
+            font-size: 1.5rem;
+            margin-bottom: 2px;
+            color: var(--rose-pink);
+        }
+
+        .floating-cart-count {
+            background: var(--rose-pink);
+            color: var(--white);
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: bold;
+            position: absolute;
+            top: -5px;
+            right: -5px;
+        }
+
+        /* Hero Section */
+        .blossom-hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, var(--rose-pink), var(--fuchsia));
+        }
+
+        .blossom-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><path d="M50,10 C60,20 70,30 80,40 C90,50 90,60 80,70 C70,80 60,90 50,100 C40,90 30,80 20,70 C10,60 10,50 20,40 C30,30 40,20 50,10 Z" fill="white"/></svg>');
+            animation: floral-shimmer 8s infinite linear;
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            position: relative;
+        }
+
+        .hero-title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4.5rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+            animation: title-bloom 2s ease-out;
+        }
+
+        .shop-now-btn {
+            background: var(--white);
+            color: var(--rose-pink);
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.4s ease;
+            box-shadow: var(--petal-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shop-now-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--bloom-glow);
+            color: var(--fuchsia);
+            background: linear-gradient(135deg, var(--white), var(--blush));
+        }
+
+        .shop-now-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 5px;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.5);
+            opacity: 0;
+            border-radius: 100%;
+            transform: scale(1, 1) translate(-50%);
+            transform-origin: 50% 50%;
+        }
+
+        .shop-now-btn:hover::after {
+            animation: petal-ripple 1s ease-out;
+        }
+
+        /* Petal Animation */
+        .petal {
+            position: absolute;
+            background: var(--white);
+            border-radius: 50% 50% 50% 0;
+            opacity: 0.7;
+            animation: petal-fall linear forwards;
+            z-index: 1;
+        }
+
+        /* Categories Section */
+        .shop-categories {
+            padding: 80px 40px;
+            background: var(--cream);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--rose-pink);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, var(--blush), var(--fuchsia));
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .bloom-card {
+            height: 350px;
+            perspective: 1000px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .bloom-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+            border-radius: 20px;
+            box-shadow: var(--petal-shadow);
+        }
+
+        .bloom-card:hover .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card-front {
+            background: linear-gradient(135deg, var(--baby-pink), var(--blush));
+            color: var(--rose-pink);
+        }
+
+        .card-back {
+            background: linear-gradient(135deg, var(--dusty-rose), var(--rose-pink));
+            color: var(--white);
+            transform: rotateY(180deg);
+        }
+
+        .card-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            transition: transform 0.5s ease;
+        }
+
+        .bloom-card:hover .card-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        .card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .card-description {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Bouquet Sections - Updated for Real Images */
+        .bouquet-section {
+            padding: 80px 40px;
+            background: linear-gradient(to bottom, var(--baby-pink), var(--cream));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bouquet-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.05"><path d="M50,10 C60,20 70,30 80,40 C90,50 90,60 80,70 C70,80 60,90 50,100 C40,90 30,80 20,70 C10,60 10,50 20,40 C30,30 40,20 50,10 Z" fill="%23e75480"/></svg>');
+            animation: floral-swirl 30s infinite linear;
+        }
+
+        .bouquet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .bouquet-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--petal-shadow);
+            transition: all 0.5s ease;
+            position: relative;
+        }
+
+        .bouquet-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: var(--bloom-glow);
+        }
+
+        .bouquet-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(231, 84, 128, 0.1), rgba(255, 105, 180, 0.1));
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 1;
+        }
+
+        .bouquet-card:hover::before {
+            opacity: 1;
+        }
+
+        /* Updated Bouquet Image Styling for Real Images */
+        .bouquet-image {
+            height: 250px;
+            background: linear-gradient(135deg, var(--blush), var(--baby-pink));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            z-index: 2;
+        }
+
+        .bouquet-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .bouquet-card:hover .bouquet-image img {
+            transform: scale(1.1);
+        }
+
+        .bouquet-image-placeholder {
+            font-size: 5rem;
+            color: var(--rose-pink);
+            transition: all 0.5s ease;
+        }
+
+        .bouquet-card:hover .bouquet-image-placeholder {
+            transform: scale(1.2);
+            color: var(--white);
+        }
+
+        .bouquet-card:hover .bouquet-image {
+            background: linear-gradient(135deg, var(--fuchsia), var(--rose-pink));
+        }
+
+        .bouquet-info {
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .bouquet-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--rose-pink);
+            transition: color 0.3s ease;
+        }
+
+        .bouquet-card:hover .bouquet-name {
+            color: var(--fuchsia);
+        }
+
+        .bouquet-price {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 15px;
+            color: var(--fuchsia);
+        }
+
+        .sale-price {
+            color: var(--sale-accent);
+            font-weight: bold;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: var(--dusty-rose);
+            font-size: 1rem;
+            margin-left: 8px;
+        }
+
+        .add-to-cart-btn {
+            background: linear-gradient(to right, var(--rose-pink), var(--fuchsia));
+            color: var(--white);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            z-index: 2;
+        }
+
+        .add-to-cart-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(231, 84, 128, 0.4);
+            background: linear-gradient(to right, var(--fuchsia), var(--rose-pink));
+        }
+
+        .add-to-cart-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .add-to-cart-btn:hover::before {
+            left: 100%;
+        }
+
+        /* Spring Bloom Sale Section */
+        .spring-sale-section {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, var(--baby-pink), var(--blush), var(--cream));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spring-sale-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.08"><path d="M50,10 C60,20 70,30 80,40 C90,50 90,60 80,70 C70,80 60,90 50,100 C40,90 30,80 20,70 C10,60 10,50 20,40 C30,30 40,20 50,10 Z" fill="%23e75480"/></svg>');
+            animation: floral-swirl 20s infinite linear;
+        }
+
+        .sale-header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .sale-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--sale-accent), var(--fuchsia));
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(231, 84, 128, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        .sale-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--rose-pink);
+            margin-bottom: 15px;
+        }
+
+        .sale-subtitle {
+            font-size: 1.2rem;
+            color: var(--fuchsia);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .sale-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--petal-shadow);
+            transition: all 0.5s ease;
+            position: relative;
+            border: 2px solid transparent;
+        }
+
+        .sale-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: var(--bloom-glow);
+            border: 2px solid var(--sale-accent);
+        }
+
+        .sale-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 143, 171, 0.1), rgba(255, 105, 180, 0.1));
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 1;
+        }
+
+        .sale-card:hover::before {
+            opacity: 1;
+        }
+
+        .sale-tag {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, var(--sale-accent), var(--fuchsia));
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            z-index: 3;
+            box-shadow: 0 3px 10px rgba(231, 84, 128, 0.3);
+        }
+
+        /* Special Offers */
+        .special-offers {
+            padding: 80px 40px;
+            background: var(--cream);
+        }
+
+        .offer-banner {
+            background: linear-gradient(135deg, var(--rose-pink), var(--fuchsia));
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            color: var(--white);
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--petal-shadow);
+            animation: offer-bloom 2s ease-out;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .offer-banner:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--bloom-glow);
+        }
+
+        .offer-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+            animation: offer-shimmer 5s infinite linear;
+        }
+
+        .offer-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .offer-text {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 20px;
+        }
+
+        .offer-ribbon {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: var(--blush);
+            color: var(--rose-pink);
+            padding: 10px 20px;
+            transform: rotate(45deg);
+            font-weight: bold;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Testimonials */
+        .customer-testimonials {
+            padding: 80px 40px;
+            background: linear-gradient(to bottom, var(--cream), var(--baby-pink));
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--petal-shadow);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--bloom-glow);
+        }
+
+        .testimonial-card::before {
+            content: '❀';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 2rem;
+            color: var(--blush);
+            opacity: 0.5;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            font-weight: 500;
+            color: var(--rose-pink);
+        }
+
+        /* Enhanced Cart Modal - Fixed height and button visibility */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .cart-modal.active {
+            display: flex;
+            animation: modal-fade-in 0.4s ease;
+        }
+
+        .cart-content {
+            background: linear-gradient(135deg, var(--cream), var(--baby-pink));
+            border-radius: 25px;
+            width: 90%;
+            max-width: 900px;
+            max-height: 85vh;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            position: relative;
+            transform: translateY(50px) scale(0.9);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-modal.active .cart-content {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+
+        .cart-header {
+            background: linear-gradient(135deg, var(--rose-pink), var(--fuchsia));
+            color: var(--white);
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .cart-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><path d="M50,10 C60,20 70,30 80,40 C90,50 90,60 80,70 C70,80 60,90 50,100 C40,90 30,80 20,70 C10,60 10,50 20,40 C30,30 40,20 50,10 Z" fill="white"/></svg>');
+            animation: floral-shimmer 8s infinite linear;
+        }
+
+        .cart-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .close-cart {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: var(--white);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .close-cart:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+
+        .cart-body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .cart-items {
+            padding: 25px 30px;
+            flex: 1;
+            overflow-y: auto;
+            background: var(--white);
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--baby-pink);
+            transition: all 0.3s ease;
+            animation: item-slide-in 0.5s ease;
+        }
+
+        .cart-item:hover {
+            background: rgba(248, 200, 220, 0.1);
+            transform: translateX(5px);
+        }
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex: 1;
+        }
+
+        .item-icon {
+            font-size: 2.5rem;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--baby-pink), var(--blush));
+            border-radius: 15px;
+            box-shadow: var(--petal-shadow);
+        }
+
+        .item-details h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--rose-pink);
+            margin-bottom: 8px;
+            font-size: 1.3rem;
+        }
+
+        .item-price {
+            color: var(--fuchsia);
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        .item-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .item-quantity {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--baby-pink);
+            border-radius: 50px;
+            padding: 5px 15px;
+        }
+
+        .quantity-btn {
+            background: var(--white);
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            color: var(--rose-pink);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .quantity-btn:hover {
+            background: var(--rose-pink);
+            color: var(--white);
+            transform: scale(1.1);
+        }
+
+        .quantity {
+            font-weight: 600;
+            min-width: 30px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .remove-item {
+            background: none;
+            border: none;
+            color: var(--dusty-rose);
+            cursor: pointer;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .remove-item:hover {
+            color: var(--rose-pink);
+            background: rgba(231, 84, 128, 0.1);
+            transform: scale(1.1);
+        }
+
+        .cart-footer {
+            padding: 25px 30px;
+            background: var(--white);
+            border-top: 1px solid var(--baby-pink);
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.05);
+            flex-shrink: 0;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+            font-weight: 500;
+            padding: 15px 0;
+            border-top: 1px dashed var(--baby-pink);
+            border-bottom: 1px dashed var(--baby-pink);
+        }
+
+        .total-amount {
+            color: var(--fuchsia);
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .checkout-btn {
+            background: linear-gradient(to right, var(--rose-pink), var(--fuchsia));
+            color: var(--white);
+            border: none;
+            padding: 18px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: var(--petal-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--bloom-glow);
+        }
+
+        .checkout-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .checkout-btn:hover::before {
+            left: 100%;
+        }
+
+        .empty-cart {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--dusty-rose);
+        }
+
+        .empty-cart-icon {
+            font-size: 5rem;
+            margin-bottom: 25px;
+            opacity: 0.7;
+            animation: bounce 2s infinite;
+        }
+
+        .empty-cart h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--rose-pink);
+        }
+
+        .empty-cart p {
+            font-size: 1.1rem;
+            max-width: 400px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Enhanced Notification Modal */
+        .notification-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 2001;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .notification-modal.active {
+            display: flex;
+            animation: modal-fade-in 0.4s ease;
+        }
+
+        .notification-content {
+            background: linear-gradient(135deg, var(--cream), var(--baby-pink));
+            border-radius: 25px;
+            width: 90%;
+            max-width: 450px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            position: relative;
+            transform: translateY(50px) scale(0.9);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+        }
+
+        .notification-modal.active .notification-content {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+
+        .notification-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.05"><path d="M50,10 C60,20 70,30 80,40 C90,50 90,60 80,70 C70,80 60,90 50,100 C40,90 30,80 20,70 C10,60 10,50 20,40 C30,30 40,20 50,10 Z" fill="%23e75480"/></svg>');
+        }
+
+        .notification-icon {
+            font-size: 5rem;
+            margin-bottom: 25px;
+            animation: icon-pop 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .notification-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--rose-pink);
+        }
+
+        .notification-message {
+            margin-bottom: 30px;
+            line-height: 1.6;
+            font-size: 1.1rem;
+            color: var(--dusty-rose);
+        }
+
+        .notification-btn {
+            background: linear-gradient(to right, var(--rose-pink), var(--fuchsia));
+            color: var(--white);
+            border: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: var(--petal-shadow);
+            font-size: 1.1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .notification-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--bloom-glow);
+        }
+
+        .notification-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .notification-btn:hover::before {
+            left: 100%;
+        }
+
+       
+        /* Animations */
+        @keyframes petal-fall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @keyframes floral-shimmer {
+            0% {
+                background-position: 0 0;
+            }
+            100% {
+                background-position: 100px 100px;
+            }
+        }
+
+        @keyframes title-bloom {
+            0% {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes petal-ripple {
+            0% {
+                transform: scale(0, 0);
+                opacity: 0.5;
+            }
+            100% {
+                transform: scale(20, 20);
+                opacity: 0;
+            }
+        }
+
+        @keyframes floral-swirl {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes offer-bloom {
+            0% {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes offer-shimmer {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 4px 15px rgba(231, 84, 128, 0.3);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 4px 20px rgba(231, 84, 128, 0.5);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 4px 15px rgba(231, 84, 128, 0.3);
+            }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        @keyframes modal-fade-in {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes item-slide-in {
+            0% {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        @keyframes icon-pop {
+            0% {
+                transform: scale(0);
+            }
+            70% {
+                transform: scale(1.2);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .shop-categories, .bouquet-section, .special-offers, .customer-testimonials, .spring-sale-section {
+                padding: 60px 20px;
+            }
+            
+            .blossom-footer {
+                padding: 40px 20px 20px;
+            }
+            
+            .cart-content {
+                width: 95%;
+            }
+            
+            .cart-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+            
+            .item-actions {
+                display: flex;
+                justify-content: space-between;
+                width: 100%;
+            }
+            
+            .floating-cart-button {
+                bottom: 20px;
+                right: 20px;
+                width: 60px;
+                height: 60px;
+            }
+            
+            .floating-cart-icon {
+                font-size: 1.3rem;
+            }
+        }
+                .stellar-footer {
+            background: linear-gradient(135deg, var(--velvet-pink), var(--bloom-fuchsia));
+            color: white;
+            padding: 50px 20px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nebula-footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .cosmic-footer-column {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .galactic-footer-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .galactic-footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: white;
+        }
+
+        .quantum-footer-links {
+            list-style: none;
+        }
+
+        .cosmic-footer-link {
+            margin-bottom: 10px;
+        }
+
+        .cosmic-footer-link a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .cosmic-footer-link a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .stellar-footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .mission-card, .florist-card, .cosmic-carousel-slide {
+                min-width: 250px;
+                width: 250px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stellar-header {
+                padding: 15px 20px;
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .stellar-title {
+                font-size: 2.5rem;
+            }
+            
+            .cosmic-section {
+                padding: 50px 20px;
+            }
+            
+            .mission-nav, .florist-nav, .cosmic-carousel-nav {
+                display: none;
+            }
+            
+            .mission-card, .florist-card, .cosmic-carousel-slide {
+                min-width: 220px;
+                width: 220px;
+            }
+            
+            .cosmic-track, .florist-track, .cosmic-carousel-track {
+                gap: 15px;
+            }
+        }
   #florp-footer.ziggly {
   --zig-pink-dark: #c71585;
   --zig-pink-light: #ffb6c1;
@@ -810,557 +2359,31 @@
     text-align: center;
   }
 }
-/* Import Montserrat font from Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
-
-/* Fullscreen overlay with pink gradient & subtle background */
-.bloom-overlay {
-  position: fixed;
-  inset: 0;
-  background: linear-gradient(135deg, #fbcce7 0%, #f7a7c4 70%);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden;
-  z-index: 10000;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.5s ease;
-  font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-
-.bloom-overlay.show {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-/* Flower bud container */
-.flower-bud {
-  position: relative;
-  width: 150px;
-  height: 150px;
-  cursor: default;
-  z-index: 10;
-}
-
-/* Petals base styles */
-.petals span {
-  position: absolute;
-  width: 70px;
-  height: 70px;
-  background: radial-gradient(circle at 50% 50%, #fff0f6, #f06292);
-  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
-  box-shadow: 0 0 10px rgba(240, 98, 146, 0.6);
-  opacity: 0;
-  transform-origin: center bottom;
-  animation-fill-mode: forwards;
-  filter: drop-shadow(0 0 5px #f48fb1);
-}
-
-/* Position petals around the bud */
-.petals span:nth-child(1) { top: 0; left: 40px; transform: rotate(0deg) scale(0.4); }
-.petals span:nth-child(2) { top: 25px; left: 90px; transform: rotate(60deg) scale(0.4); }
-.petals span:nth-child(3) { top: 80px; left: 105px; transform: rotate(120deg) scale(0.4); }
-.petals span:nth-child(4) { top: 120px; left: 70px; transform: rotate(180deg) scale(0.4); }
-.petals span:nth-child(5) { top: 105px; left: 15px; transform: rotate(240deg) scale(0.4); }
-.petals span:nth-child(6) { top: 50px; left: 0; transform: rotate(300deg) scale(0.4); }
-
-/* Animate blooming petals */
-@keyframes bloomPetal {
-  0% { opacity: 0; transform: scale(0.4) translateY(20px); }
-  100% { opacity: 1; transform: scale(1) translateY(0); }
-}
-
-/* Animate each petal blooming with stagger */
-.petals span:nth-child(1) { animation: bloomPetal 0.6s forwards 0.2s; }
-.petals span:nth-child(2) { animation: bloomPetal 0.6s forwards 0.35s; }
-.petals span:nth-child(3) { animation: bloomPetal 0.6s forwards 0.5s; }
-.petals span:nth-child(4) { animation: bloomPetal 0.6s forwards 0.65s; }
-.petals span:nth-child(5) { animation: bloomPetal 0.6s forwards 0.8s; }
-.petals span:nth-child(6) { animation: bloomPetal 0.6s forwards 0.95s; }
-
-/* Modal content box - initially hidden, appear after bloom */
-.modal-content {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 350px;
-  padding: 30px 40px;
-  background: rgba(255, 240, 245, 0.9);
-  border-radius: 25px;
-  box-shadow: 0 0 30px rgba(245, 105, 170, 0.7);
-  color: #b3395a;
-  transform: translate(-50%, -50%) scale(0.5);
-  opacity: 0;
-  text-align: center;
-  z-index: 15;
-  transition: opacity 0.8s ease 1.2s, transform 0.8s ease 1.2s;
-  font-family: 'Montserrat', sans-serif;
-}
-
-.bloom-overlay.show .modal-content {
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1);
-}
-
-/* Text styling */
-.modal-content h2 {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
-  font-weight: 700;
-  background: linear-gradient(90deg, #ad1457, #f48fb1); /* deep pink to soft pink gradient */
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #ad1457; /* fallback */
-}
-
-.modal-content p {
-  font-size: 1.1rem;
-  margin-bottom: 1.6rem;
-  font-weight: 500;
-  line-height: 1.4;
-  color: #880e4f; /* dark raspberry */
-}
-
-/* Shop Now button styled as link */
-#shopBtn {
-  display: inline-block;
-  background: linear-gradient(45deg, #f48fb1, #ad1457);
-  border: none;
-  padding: 14px 38px;
-  border-radius: 50px;
-  font-size: 1.1rem;
-  font-weight: 600;
-  color: white;
-  cursor: pointer;
-  box-shadow: 0 0 15px #ad1457, 0 0 30px #f48fb1;
-  animation: pulseGlow 2.8s infinite ease-in-out;
-  user-select: none;
-  text-decoration: none;
-  transition: transform 0.3s ease;
-}
-
-#shopBtn:hover {
-  transform: scale(1.1);
-  box-shadow: 0 0 30px #f48fb1, 0 0 60px #ad1457;
-}
-
-/* Button focus for accessibility */
-#shopBtn:focus {
-  outline: none;
-  box-shadow: 0 0 40px #ff79c6;
-}
-
-/* Sparkle canvas overlay - full screen */
-#sparkleCanvas {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9998;
-}
-
-/* Sparkle animation for the button */
-@keyframes pulseGlow {
-  0%, 100% {
-    box-shadow: 0 0 15px #ad1457, 0 0 30px #f48fb1;
-  }
-  50% {
-    box-shadow: 0 0 25px #f48fb1, 0 0 50px #ad1457;
-  }
-}
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;600&display=swap');
-
-.hidden {
-  display: none;
-}
-
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;600&display=swap');
-
-.hidden {
-  display: none;
-}
-
-/* Modal Background Overlay */
-.nebula-bloom {
-  position: fixed;
-  inset: 0;
-  background: rgba(255, 240, 250, 0.85);
-  background-image: url('https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1000&q=80');
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  animation: stardustFadeIn 0.6s ease forwards;
-  backdrop-filter: blur(6px);
-}
-
-/* Modal Content Box */
-.stellar-bud {
-  background: rgba(255, 255, 255, 0.95);
-  border: 2px solid #f8bbd0;
-  border-radius: 24px;
-  padding: 35px 45px;
-  max-width: 420px;
-  width: 90%;
-  text-align: center;
-  box-shadow: 0 0 30px rgba(255, 105, 180, 0.4);
-  font-family: 'Montserrat', sans-serif;
-  transform: scale(0.8) rotateX(20deg);
-  opacity: 0;
-  animation: cosmicRise 0.7s ease forwards 0.3s;
-}
-
-/* Heading */
-.blossom-heading {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.9rem;
-  margin-bottom: 12px;
-  background: linear-gradient(90deg, #ec407a, #f8bbd0);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #d81b60;
-}
-
-/* Subtext */
-.blossom-subtext {
-  color: #6a1b4d;
-  font-size: 1.05rem;
-  margin-bottom: 25px;
-  line-height: 1.5;
-}
-
-/* Action Button */
-.stellar-action {
-  background: linear-gradient(135deg, #f06292, #f48fb1);
-  color: white;
-  font-weight: 600;
-  padding: 14px 34px;
-  border-radius: 50px;
-  text-decoration: none;
-  box-shadow: 0 0 15px #ec407a, 0 0 30px #f8bbd0;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  font-size: 1.05rem;
-}
-
-.stellar-action:hover {
-  transform: scale(1.08);
-  box-shadow: 0 0 25px #f48fb1, 0 0 45px #ec407a;
-}
-
-/* Close Button */
-.petal-exit {
-  position: absolute;
-  top: 12px;
-  right: 20px;
-  background: transparent;
-  border: none;
-  font-size: 2rem;
-  font-weight: 600;
-  color: #d81b60;
-  cursor: pointer;
-  transition: color 0.3s ease;
-}
-
-.petal-exit:hover {
-  color: #ad1457;
-}
-
-/* Animations */
-@keyframes stardustFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes cosmicRise {
-  0% {
-    transform: scale(0.8) rotateX(20deg);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(1) rotateX(0);
-    opacity: 1;
-  }
-}
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;600&display=swap');
-
-/* 🌸 Hidden Utility */
-.hidden {
-  display: none;
-}
-
-/* 🌸 Modal Background */
-.nebula-bloom {
-  position: fixed;
-  inset: 0;
-  background: rgba(255, 245, 250, 0.88);
-  background-image: url('https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1400&q=80');
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  backdrop-filter: blur(8px);
-  animation: stardustFadeIn 0.5s ease forwards;
-}
-
-/* 🌸 Modal Box */
-.stellar-bud {
-  position: relative;
-  background: rgba(255, 255, 255, 0.96);
-  border: 3px solid #f8bbd0;
-  border-radius: 24px;
-  padding: 40px 35px;
-  max-width: 420px;
-  width: 90%;
-  text-align: center;
-  box-shadow: 0 0 35px rgba(240, 98, 146, 0.4);
-  font-family: 'Montserrat', sans-serif;
-  transform: scale(0.8) rotateX(15deg);
-  opacity: 0;
-  animation: cosmicRise 0.6s ease forwards 0.3s;
-}
-
-/* 🌸 Heading */
-.blossom-heading {
-  font-family: 'Playfair Display', serif;
-  font-size: 2rem;
-  margin-bottom: 12px;
-  background: linear-gradient(90deg, #ec407a, #f8bbd0);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* 🌸 Subtext */
-.blossom-subtext {
-  color: #6a1b4d;
-  font-size: 1.05rem;
-  margin-bottom: 25px;
-}
-
-/* 🌸 CTA Button */
-.stellar-action {
-  background: linear-gradient(135deg, #f06292, #f48fb1);
-  color: white;
-  font-weight: 600;
-  padding: 14px 34px;
-  border-radius: 50px;
-  text-decoration: none;
-  font-size: 1rem;
-  box-shadow: 0 0 18px #ec407a, 0 0 35px #f8bbd0;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.stellar-action:hover {
-  transform: scale(1.1);
-  box-shadow: 0 0 25px #f48fb1, 0 0 45px #ec407a;
-}
-
-/* 🌸 Close Button */
-.petal-exit {
-  position: absolute;
-  top: 12px;
-  right: 20px;
-  background: transparent;
-  border: none;
-  font-size: 1.8rem;
-  color: #d81b60;
-  cursor: pointer;
-  transition: color 0.3s ease;
-}
-
-.petal-exit:hover {
-  color: #ad1457;
-}
-
-/* 🌸 Cart Icon Button */
-.floating-cart-btn {
-  position: fixed;
-  top: 20px;
-  right: 20px;
-  background: #f8bbd0;
-  border: none;
-  padding: 12px;
-  font-size: 1.4rem;
-  border-radius: 50%;
-  cursor: pointer;
-  z-index: 10000;
-  box-shadow: 0 0 10px #f48fb1;
-  transition: transform 0.2s ease;
-}
-
-.floating-cart-btn:hover {
-  transform: scale(1.1);
-}
-
-/* 🌸 Animations */
-@keyframes stardustFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes cosmicRise {
-  from {
-    transform: scale(0.8) rotateX(15deg);
-    opacity: 0;
-  }
-  to {
-    transform: scale(1) rotateX(0deg);
-    opacity: 1;
-  }
-}
-   /* 🌿 Suggestion Box */
-    .loapSuggestionBox_001 {
-      position: absolute;
-      top: 100%;
-      left: 0;
-      right: 0;
-        background: linear-gradient(135deg, #ffe6eb 0%, #ffd6e0 50%, #ffc2d1 100%);
-      border: 1px solid #ddd;
-      border-radius: 0 0 8px 8px;
-      z-index: 999;
-      max-height: 200px;
-      overflow-y: auto;
-      display: none;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    }
-    .loapSuggestionItem_001 {
-      padding: 8px 12px;
-      cursor: pointer;
-      color: #EC167F;
-      transition: background 0.2s ease;
-    }
-    .loapSuggestionItem_001:hover {
-      background: #EC167F;
-      color: white;
-    }
-
-    /* 🌸 Floral Modal Overlay */
-    .loapModalOverlay_001 {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.55);
-      display: none;
-      justify-content: center;
-      align-items: center;
-      z-index: 2000;
-      backdrop-filter: blur(4px);
-    }
-
-    /* 🌺 Modal Box with Floral Background */
-    .loapModalBox_001 {
-      background: linear-gradient(135deg, #ffe6f0, #ffd6e0, #ffcde0);
-      color: #54213d;
-      padding: 2rem;
-      border-radius: 20px;
-      text-align: center;
-      position: relative;
-      animation: loapBloomIn_001 0.7s ease forwards;
-      width: 330px;
-      box-shadow: 0 0 20px rgba(255,182,193,0.6);
-    }
-
-    /* ✨ Blooming Animation */
-    @keyframes loapBloomIn_001 {
-      0% {
-        transform: scale(0.4) rotate(-10deg);
-        opacity: 0;
-      }
-      60% {
-        transform: scale(1.1) rotate(3deg);
-        opacity: 1;
-      }
-      100% {
-        transform: scale(1) rotate(0deg);
-      }
-    }
-
-    /* 🌼 Glow pulse behind modal */
-    .loapModalBox_001::before {
-      content: "";
-      position: absolute;
-      top: -15px;
-      left: -15px;
-      right: -15px;
-      bottom: -15px;
-      background: radial-gradient(circle, rgba(255,192,203,0.4), transparent 70%);
-      z-index: -1;
-      border-radius: 30px;
-      animation: loapGlowPulse_001 3s infinite ease-in-out;
-    }
-    @keyframes loapGlowPulse_001 {
-      0%, 100% { opacity: 0.6; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.1); }
-    }
-
-    /* ❌ Close Icon */
-    .loapModalClose_001 {
-      position: absolute;
-      top: 12px;
-      right: 18px;
-      font-size: 22px;
-      color: #54213d;
-      cursor: pointer;
-      transition: transform 0.4s ease, color 0.3s ease;
-    }
-    .loapModalClose_001:hover {
-      transform: rotate(180deg) scale(1.2);
-      color: #d63384;
-    }
-
-    /* 🌷 OK Button */
-    .loapModalButton_001 {
-      background: white;
-      color: #d63384;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 12px;
-      margin-top: 1rem;
-      cursor: pointer;
-      font-weight: 600;
-      transition: background 0.3s ease, transform 0.3s ease;
-    }
-    .loapModalButton_001:hover {
-      background: #ffe6f0;
-      transform: scale(1.05);
-    }
-
-    /* 🌿 Navbar Search Container */
-    .loapSearchWrapper_001 {
-      position: relative;
-      width: 250px;
-    }
 html, body {
-  max-width: 100%;
-  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* prevents horizontal scroll caused by 100vw elements */
 }
-</style>
-
+    </style>
 </head>
 <body>
-<!-- Blooming Flower Modal -->
-<div id="bloomModal" class="bloom-overlay">
-  <div class="flower-bud">
-    <div class="petals">
-      <span></span><span></span><span></span><span></span><span></span><span></span>
-    </div>
+    
+    <!-- 🌸 Petal Paradise Deluxe Modal -->
+<div id="celestialRosePortal">
+  <div id="petalAuroraSanctum">
+    <button id="petalExitCharm">✿</button>
+    <h2>Welcome to our Flower shop</h2>
+    <p>Where every bloom speaks the language of elegance and grace.</p>
+    <div class="glowOrb"></div>
+    <div class="glowOrb"></div>
   </div>
-  <div class="modal-content">
-    <h2>🌸 Bloom Into Savings!</h2>
-    <p>Step into our garden of wonders — enjoy 10% off your first bouquet, handpicked just for you!</p>
-   <a href="index.html" id="shopBtn" role="button" tabindex="0">Shop Now</a>
-  </div>
-  <canvas id="sparkleCanvas"></canvas>
 </div>
-
-
-
- <header class="custom-header">
+     <header class="custom-header">
         <div class="logo">
             <img src="logor.jpg.png" alt="" class="img-fluid" id="my">
              </div>
@@ -1371,7 +2394,7 @@ html, body {
               <a href="About Us.html">About Us</a>
               <a href="FAQS.html">FAQs</a>
               <a href="Contact Us.html">Contact Us</a>
-              <i class="fa-solid fa-cart-shopping" id="cart"></i>
+              <i class="fa-solid fa-cart-shopping"></i>
             </nav>
            <div class="menu-toggle" onclick="document.querySelector('#nav-links').classList.toggle('active')">
             <span></span>
@@ -1401,7 +2424,7 @@ html, body {
           <a class="nav-link" href="Flower box.html" id="box">Flower Box</a>
         </li>
           <li class="nav-item dropdown">
-          <a class="nav-link " href="single flower.html"  role="button"  aria-expanded="false" id="flof">
+          <a class="nav-link " href="single flower.html"  role="button" aria-expanded="false" id="flof">
             Single Flower
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
@@ -1409,38 +2432,22 @@ html, body {
             <li><a class="dropdown-item" href="single flower.html">White Rose</a></li>
             <li><a class="dropdown-item" href="single flower.html">Daisy</a></li>
               <li><a class="dropdown-item" href="single flower.html">Defodils</a></li>
-            <li><a class="dropdown-item" href="single flower.html">Tulip</a></li>
-            <li><a class="dropdown-item" href="single flower.html">Orchid</a></li>
-             <li><a class="dropdown-item" href="single flower.html">Lavender</a></li>
-              <li><a class="dropdown-item" href="single flower.html"> Bluebell flower</a></li>
-                <li><a class="dropdown-item" href="single flower.html">Iris</a></li>
-
-
+            
             
           </ul>
         </li>
-          <li class="nav-item">                                     
-
-          <a class="nav-link" href="Flower Basket.html" id="flo1"> Flower Basket</a>
-        </li>
          
-         <li class="nav-item">                                     
-
-          <a class="nav-link" href="wedding.html" id="box">Wedding</a>
-        </li>
         <li class="nav-item dropdown">
           <a class="nav-link " href="ocassion.html" role="button" aria-expanded="false" id="box">
             Ocassions 
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
             <li><a class="dropdown-item" href="ocassion.html">Birthday</a></li>
-            <li><a class="dropdown-item" href="ocassion.html">Get well soon</a></li>
+            <li><a class="dropdown-item" href="ocassion.html">Wedding</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Father's day</a></li>
               <li><a class="dropdown-item" href="ocassion.html">Christmas</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Mother's day</a></li>
             <li><a class="dropdown-item" href="ocassion.html">Anniversary</a></li>
-             <li><a class="dropdown-item" href="ocassion.html">Eid</a></li>
-              <li><a class="dropdown-item" href="ocassion.html"> Sympathy</a></li>
                 <li><a class="dropdown-item" href="ocassion.html">Congratulations</a></li>
 
 
@@ -1455,7 +2462,7 @@ html, body {
              
            
       </ul>
-        <form class="d-flex ms-auto loapSearchWrapper_001" id="loapSearchForm_001" onsubmit="return false;"   autocomplete="new-password">
+       <form class="d-flex ms-auto loapSearchWrapper_001" id="loapSearchForm_001" onsubmit="return false;"   autocomplete="new-password">
                 <input  class="form-control me-2  " id="navinp" type="search" placeholder="Search" aria-label="Search" >
                 <!-- <button class="btn btn-outline-success" type="submit">Search</button> -->
                 <div class="loapSuggestionBox_001" id="loapSuggestionBox_001"></div>
@@ -1464,8 +2471,964 @@ html, body {
   </div>
 </nav>                                                     
         </div>
- <!-- ---------- HTML STRUCTURE ---------- -->
+            <!-- Floating Cart Button - White -->
+    <button class="floating-cart-button">
+        <div class="floating-cart-icon">🛒</div>
+        <div class="floating-cart-count">0</div>
+    </button>
 
+    <div class="floral-container">
+        <!-- Hero Section -->
+        <section class="blossom-hero" id="blossom-hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to Petal Paradise – Where Every Bloom Speaks Beauty</h1>
+                <button class="shop-now-btn" data-target="spring-sale-section">Shop Now</button>
+            </div>
+        </section>
+
+        <!-- Shop Categories -->
+        <section class="shop-categories">
+            <h2 class="section-title">Our Floral Collections</h2>
+            <div class="category-grid">
+                <div class="bloom-card" data-target="roses-section">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon">🌹</div>
+                            <h3 class="card-title">Roses</h3>
+                            <p class="card-description">Classic elegance in every petal</p>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="card-title">Roses</h3>
+                            <p class="card-description">Discover our exquisite collection of roses in various colors and arrangements.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bloom-card" data-target="tulips-section">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon">🌷</div>
+                            <h3 class="card-title">Tulips</h3>
+                            <p class="card-description">Spring's delicate beauty</p>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="card-title">Tulips</h3>
+                            <p class="card-description">Brighten any space with our vibrant tulip arrangements.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bloom-card" data-target="lilies-section">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon">💮</div>
+                            <h3 class="card-title">Lilies</h3>
+                            <p class="card-description">Elegance and fragrance combined</p>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="card-title">Lilies</h3>
+                            <p class="card-description">Experience the captivating beauty and scent of our lily collections.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bloom-card" data-target="orchids-section">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon">🌸</div>
+                            <h3 class="card-title">Orchids</h3>
+                            <p class="card-description">Exotic and sophisticated</p>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="card-title">Orchids</h3>
+                            <p class="card-description">Add a touch of exotic elegance with our orchid selections.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Spring Bloom Sale Section -->
+        <section class="spring-sale-section" id="spring-sale-section">
+            <div class="sale-header">
+                <div class="sale-badge">Limited Time Offer</div>
+                <h2 class="sale-title">Spring Bloom Sale</h2>
+                <p class="sale-subtitle">Enjoy up to 40% off on our most popular seasonal bouquets. Fresh flowers at incredible prices!</p>
+            </div>
+            <div class="bouquet-grid">
+                <!-- 15 sale bouquet cards with real images -->
+                <div class="sale-card">
+                    <div class="sale-tag">40% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="orc.jpg.jpg" alt="Spring Fling Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Spring Fling</h3>
+                        <p class="bouquet-price"><span class="sale-price">$47.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Spring Fling" data-price="47.99" data-icon="🌼">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">35% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="dozon.jpg.jpg" alt="Tropical Paradise Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Tropical Paradise</h3>
+                        <p class="bouquet-price"><span class="sale-price">$51.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Tropical Paradise" data-price="51.99" data-icon="🌺">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">30% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="fig.jpg.png" alt="Sunshine Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Sunshine Bouquet</h3>
+                        <p class="bouquet-price"><span class="sale-price">$55.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Sunshine Bouquet" data-price="55.99" data-icon="🌻">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">40% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="imgi_221_BouquetofWhitePinkTulips-1752902739332-removebg-preview.png" alt="Garden Fresh Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Garden Fresh</h3>
+                        <p class="bouquet-price"><span class="sale-price">$47.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Garden Fresh" data-price="47.99" data-icon="💐">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">25% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="imgi_184_WhatsApp-Image-2024-12-25-at-7.59.31-PM-removebg-preview.png" alt="Blossom Delight Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Blossom Delight</h3>
+                        <p class="bouquet-price"><span class="sale-price">$59.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Blossom Delight" data-price="59.99" data-icon="🏵️">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">35% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="cool.jpg.jpg" alt="Rose Garden Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Rose Garden</h3>
+                        <p class="bouquet-price"><span class="sale-price">$51.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Rose Garden" data-price="51.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">30% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="new.jpg.jpg" alt="Tulip Fantasy Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Tulip Fantasy</h3>
+                        <p class="bouquet-price"><span class="sale-price">$55.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Tulip Fantasy" data-price="55.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">40% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="celeb.jpg.png" alt="Lily Serenity Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Lily Serenity</h3>
+                        <p class="bouquet-price"><span class="sale-price">$47.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Lily Serenity" data-price="47.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">25% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="bal.jpg.jpg" alt="Orchid Elegance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Orchid Elegance</h3>
+                        <p class="bouquet-price"><span class="sale-price">$59.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Orchid Elegance" data-price="59.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">35% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="dais.jpg.jpg" alt="Daisy Dream Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Daisy Dream</h3>
+                        <p class="bouquet-price"><span class="sale-price">$51.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Daisy Dream" data-price="51.99" data-icon="🌼">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">30% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="cre.jpg.jpg" alt="Hibiscus Heaven Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Hibiscus Heaven</h3>
+                        <p class="bouquet-price"><span class="sale-price">$55.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Hibiscus Heaven" data-price="55.99" data-icon="🌺">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">40% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="imgi_483_featured_12917-removebg-preview.png" alt="Sunflower Joy Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Sunflower Joy</h3>
+                        <p class="bouquet-price"><span class="sale-price">$47.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Sunflower Joy" data-price="47.99" data-icon="🌻">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">25% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="miy.jpg.jpg" alt="Mixed Bloom Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Mixed Bloom</h3>
+                        <p class="bouquet-price"><span class="sale-price">$59.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Mixed Bloom" data-price="59.99" data-icon="💐">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">35% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="mimi.jpg.jpg" alt="Floral Fantasy Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Floral Fantasy</h3>
+                        <p class="bouquet-price"><span class="sale-price">$51.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Floral Fantasy" data-price="51.99" data-icon="🏵️">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-tag">30% OFF</div>
+                    <div class="bouquet-image">
+                        <img src="yi.jpg.jpg" alt="Pink Romance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pink Romance</h3>
+                        <p class="bouquet-price"><span class="sale-price">$55.99</span> <span class="original-price">$79.99</span></p>
+                        <button class="add-to-cart-btn" data-name="Pink Romance" data-price="55.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roses Section -->
+        <section class="bouquet-section" id="roses-section">
+            <h2 class="section-title">Exquisite Rose Bouquets</h2>
+            <div class="bouquet-grid">
+                <!-- 15 rose bouquet cards with real images -->
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="wed.jpg.webp" alt="Red Romance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Red Romance</h3>
+                        <p class="bouquet-price">$79.99</p>
+                        <button class="add-to-cart-btn" data-name="Red Romance" data-price="79.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="per.jpg.jpg" alt="Pink Perfection Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pink Perfection</h3>
+                        <p class="bouquet-price">$74.99</p>
+                        <button class="add-to-cart-btn" data-name="Pink Perfection" data-price="74.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="box.jpg.jpg" alt="White Elegance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">White Elegance</h3>
+                        <p class="bouquet-price">$69.99</p>
+                        <button class="add-to-cart-btn" data-name="White Elegance" data-price="69.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="lop.jpg.jpg" alt="Yellow Sunshine Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">love Roses</h3>
+                        <p class="bouquet-price">$72.99</p>
+                        <button class="add-to-cart-btn" data-name="love Roses" data-price="72.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="brt.jpg.png" alt="Lavender Dreams Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Rose Dreams</h3>
+                        <p class="bouquet-price">$84.99</p>
+                        <button class="add-to-cart-btn" data-name="Rose Dreams" data-price="84.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="chr.jpg.jpg" alt="Coral Charm Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Floral Charm</h3>
+                        <p class="bouquet-price">$76.99</p>
+                        <button class="add-to-cart-btn" data-name="Floral Charm" data-price="76.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="whi.jpg.png" alt="Peach Blossom Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">White Blossom</h3>
+                        <p class="bouquet-price">$78.99</p>
+                        <button class="add-to-cart-btn" data-name="White Blossom" data-price="78.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="mit.jpg.jpg" alt="Rainbow Delight Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Mix Delight</h3>
+                        <p class="bouquet-price">$89.99</p>
+                        <button class="add-to-cart-btn" data-name="Mix Delight" data-price="89.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="mob.jpg.jpg" alt="Velvet Passion Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Velvet Passion</h3>
+                        <p class="bouquet-price">$82.99</p>
+                        <button class="add-to-cart-btn" data-name="Velvet Passion" data-price="82.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="plp.jpg.webp" alt="Garden Romance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Garden Romance</h3>
+                        <p class="bouquet-price">$87.99</p>
+                        <button class="add-to-cart-btn" data-name="Garden Romance" data-price="87.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="do.jpg.webp" alt="Royal Majesty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Royal Majesty</h3>
+                        <p class="bouquet-price">$94.99</p>
+                        <button class="add-to-cart-btn" data-name="Royal Majesty" data-price="94.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="def.jpg.jpg" alt="Sweet Serenade Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Sweet Bloom</h3>
+                        <p class="bouquet-price">$71.99</p>
+                        <button class="add-to-cart-btn" data-name="Sweet Bloom" data-price="71.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="yte.jpg.jpg" alt="Enchanted Rose Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Enchanted Rose</h3>
+                        <p class="bouquet-price">$85.99</p>
+                        <button class="add-to-cart-btn" data-name="Enchanted Rose" data-price="85.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="blt.jpg.jpg" alt="Blushing Beauty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Blushing Beauty</h3>
+                        <p class="bouquet-price">$79.99</p>
+                        <button class="add-to-cart-btn" data-name="Blushing Beauty" data-price="79.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="blf.jpg.jpg" alt="Timeless Love Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Timeless Love</h3>
+                        <p class="bouquet-price">$91.99</p>
+                        <button class="add-to-cart-btn" data-name="Timeless Love" data-price="91.99" data-icon="🌹">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tulips Section -->
+        <section class="bouquet-section" id="tulips-section">
+            <h2 class="section-title">Vibrant Tulip Arrangements</h2>
+            <div class="bouquet-grid">
+                <!-- 15 tulip bouquet cards with real images -->
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="ptp.jpg.jpg" alt="Spring Symphony Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Spring Symphony</h3>
+                        <p class="bouquet-price">$59.99</p>
+                        <button class="add-to-cart-btn" data-name="Spring Symphony" data-price="59.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="tui.jpg.jpg" alt="Dutch Delight Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">tulip Delight</h3>
+                        <p class="bouquet-price">$64.99</p>
+                        <button class="add-to-cart-btn" data-name="tulip Delight" data-price="64.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="2l1.jpg.jpg" alt="Rainbow Fields Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Tulip Fields</h3>
+                        <p class="bouquet-price">$69.99</p>
+                        <button class="add-to-cart-btn" data-name="Tulip Fields" data-price="69.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="pastel.jpg.jpg" alt="Pastel Dreams Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pastel Dreams</h3>
+                        <p class="bouquet-price">$62.99</p>
+                        <button class="add-to-cart-btn" data-name="Pastel Dreams" data-price="62.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="lep.jpg.webp" alt="Tulip Elegance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Tulip Elegance</h3>
+                        <p class="bouquet-price">$67.99</p>
+                        <button class="add-to-cart-btn" data-name="Tulip Elegance" data-price="67.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="who.jpg.jpg" alt="Sunset Glow Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Soft Glow</h3>
+                        <p class="bouquet-price">$65.99</p>
+                        <button class="add-to-cart-btn" data-name="Soft Glow" data-price="65.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="ota.jpg.jpg" alt="Morning Dew Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Morning Dew</h3>
+                        <p class="bouquet-price">$61.99</p>
+                        <button class="add-to-cart-btn" data-name="Morning Dew" data-price="61.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="irri.jpg.jpg" alt="Garden Fresh Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Garden Fresh</h3>
+                        <p class="bouquet-price">$63.99</p>
+                        <button class="add-to-cart-btn" data-name="Garden Fresh" data-price="63.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="bur.jpg.jpg" alt="Color Burst Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Color Burst</h3>
+                        <p class="bouquet-price">$68.99</p>
+                        <button class="add-to-cart-btn" data-name="Color Burst" data-price="68.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="flp.jpg.jpg" alt="Pure White Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pure White</h3>
+                        <p class="bouquet-price">$59.99</p>
+                        <button class="add-to-cart-btn" data-name="Pure White" data-price="59.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="vi.jpg.jpg" alt="Vibrant Mix Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Vibrant Mix</h3>
+                        <p class="bouquet-price">$66.99</p>
+                        <button class="add-to-cart-btn" data-name="Vibrant Mix" data-price="66.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="haan.jpg.png" alt="Pink Paradise Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pink Paradise</h3>
+                        <p class="bouquet-price">$64.99</p>
+                        <button class="add-to-cart-btn" data-name="Pink Paradise" data-price="64.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="fkj.jpg.webp" alt="Golden Hour Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Blooming  Hour</h3>
+                        <p class="bouquet-price">$67.99</p>
+                        <button class="add-to-cart-btn" data-name="Blooming  Hour" data-price="67.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="maj.jpg.jpg" alt="Purple Majesty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Purple Majesty</h3>
+                        <p class="bouquet-price">$69.99</p>
+                        <button class="add-to-cart-btn" data-name="Purple Majesty" data-price="69.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="stf.jpg.jpg" alt="Spring Awakening Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Spring Awakening</h3>
+                        <p class="bouquet-price">$62.99</p>
+                        <button class="add-to-cart-btn" data-name="Spring Awakening" data-price="62.99" data-icon="🌷">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lilies Section -->
+        <section class="bouquet-section" id="lilies-section">
+            <h2 class="section-title">Elegant Lily Collections</h2>
+            <div class="bouquet-grid">
+                <!-- 15 lily bouquet cards with real images -->
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="pinkl.jpg.webp" alt="Stargazer Beauty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Stargazer Beauty</h3>
+                        <p class="bouquet-price">$74.99</p>
+                        <button class="add-to-cart-btn" data-name="Stargazer Beauty" data-price="74.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="lko.jpg.jpg" alt="Casa Blanca Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">lily Elegence</h3>
+                        <p class="bouquet-price">$79.99</p>
+                        <button class="add-to-cart-btn" data-name="lily Elegence" data-price="79.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="aes.jpg.webp" alt="Asiatic Charm Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Asthetic Charm</h3>
+                        <p class="bouquet-price">$72.99</p>
+                        <button class="add-to-cart-btn" data-name="Asthetic Charm" data-price="72.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="drd.jpg.webp" alt="Oriental Dream Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Oriental Dream</h3>
+                        <p class="bouquet-price">$84.99</p>
+                        <button class="add-to-cart-btn" data-name="Oriental Dream" data-price="84.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="glt.jpg.png" alt="Tiger Lily Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Blooming Lily</h3>
+                        <p class="bouquet-price">$76.99</p>
+                        <button class="add-to-cart-btn" data-name="Blooming Lily" data-price="76.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="dpt.jpg.jpg" alt="Easter Lily Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Easter Lily</h3>
+                        <p class="bouquet-price">$69.99</p>
+                        <button class="add-to-cart-btn" data-name="Easter Lily" data-price="69.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="wap.jpg.webp" alt="Pink Perfection Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pink Perfection</h3>
+                        <p class="bouquet-price">$78.99</p>
+                        <button class="add-to-cart-btn" data-name="Pink Perfection" data-price="78.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="mklo.jpg.jpg" alt="White Heaven Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">White Heaven</h3>
+                        <p class="bouquet-price">$81.99</p>
+                        <button class="add-to-cart-btn" data-name="White Heaven" data-price="81.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="stk.jpg.jpg" alt="Golden Splendor Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">lily Splendor</h3>
+                        <p class="bouquet-price">$83.99</p>
+                        <button class="add-to-cart-btn" data-name="lily Splendor" data-price="83.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="ta3l.jpg.jpg" alt="African Queen Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Fresh Bloom</h3>
+                        <p class="bouquet-price">$86.99</p>
+                        <button class="add-to-cart-btn" data-name="Fresh Bloom" data-price="86.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="calla.jpg.jpg" alt="Regal Array Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Bridal lily</h3>
+                        <p class="bouquet-price">$89.99</p>
+                        <button class="add-to-cart-btn" data-name="Bridal lily" data-price="89.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="t2025.jpg.jpg" alt="Fragrant Beauty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Fragrant Beauty</h3>
+                        <p class="bouquet-price">$77.99</p>
+                        <button class="add-to-cart-btn" data-name="Fragrant Beauty" data-price="77.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="serve.jpg.jpg" alt="Lily Majesty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Lily Majesty</h3>
+                        <p class="bouquet-price">$82.99</p>
+                        <button class="add-to-cart-btn" data-name="Lily Majesty" data-price="82.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="kar.jpg.webp" alt="Sunset Lily Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">vibrant Lily</h3>
+                        <p class="bouquet-price">$79.99</p>
+                        <button class="add-to-cart-btn" data-name="vibrant Lily" data-price="79.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="symp.jpg.jpg" alt="Lily Symphony Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Lily Symphony</h3>
+                        <p class="bouquet-price">$85.99</p>
+                        <button class="add-to-cart-btn" data-name="Lily Symphony" data-price="85.99" data-icon="💮">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Orchids Section -->
+        <section class="bouquet-section" id="orchids-section">
+            <h2 class="section-title">Exotic Orchid Selections</h2>
+            <div class="bouquet-grid">
+                <!-- 15 orchid bouquet cards with real images -->
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="off.jpg.jpg" alt="Phalaenopsis Elegance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Orchid Elegance</h3>
+                        <p class="bouquet-price">$89.99</p>
+                        <button class="add-to-cart-btn" data-name="Orchid Elegance" data-price="89.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="phal.jpg.jpg" alt="Dendrobium Charm Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Blooming Charm</h3>
+                        <p class="bouquet-price">$94.99</p>
+                        <button class="add-to-cart-btn" data-name="Blooming Charm" data-price="94.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="lete.jpg.jpg" alt="Cattleya Beauty Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Orchid Beauty</h3>
+                        <p class="bouquet-price">$99.99</p>
+                        <button class="add-to-cart-btn" data-name="Orchid Beauty" data-price="99.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="spleen.jpg.webp" alt="Vanda Splendor Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Ordhid Splendor</h3>
+                        <p class="bouquet-price">$104.99</p>
+                        <button class="add-to-cart-btn" data-name="Ordhid Splendor" data-price="104.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="seas.jpg.jpg" alt="Oncidium Dance Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">blooming Dance</h3>
+                        <p class="bouquet-price">$87.99</p>
+                        <button class="add-to-cart-btn" data-name="blooming Dance" data-price="87.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="flopy.jpg.jpg" alt="Moth Orchid Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Aesthetic Orchid</h3>
+                        <p class="bouquet-price">$92.99</p>
+                        <button class="add-to-cart-btn" data-name="Aesthetic Orchid" data-price="92.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="att.jpg.jpg" alt="Lady Slipper Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Melodious Orchid</h3>
+                        <p class="bouquet-price">$97.99</p>
+                        <button class="add-to-cart-btn" data-name="Melodious Orchid" data-price="97.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="bir.jpg.jpg" alt="Jewel Orchid Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Precious Orchid</h3>
+                        <p class="bouquet-price">$84.99</p>
+                        <button class="add-to-cart-btn" data-name="Precious Orchid" data-price="84.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="chup.jpg.jpg" alt="Bamboo Orchid Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Orchid Charm</h3>
+                        <p class="bouquet-price">$89.99</p>
+                        <button class="add-to-cart-btn" data-name="Orchid Charm" data-price="89.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="graa.jpg.jpg" alt="Spider Orchid Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Orchid Symphony</h3>
+                        <p class="bouquet-price">$94.99</p>
+                        <button class="add-to-cart-btn" data-name="Orchid Symphony" data-price="94.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="optp.jpg.jpg" alt="Ghost Orchid Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Grace Orchid</h3>
+                        <p class="bouquet-price">$109.99</p>
+                        <button class="add-to-cart-btn" data-name="Grace Orchid" data-price="109.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="flhor.jpg.webp" alt="Monkey Face Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Orchid Flower</h3>
+                        <p class="bouquet-price">$114.99</p>
+                        <button class="add-to-cart-btn" data-name="Orchid Flower" data-price="114.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="vsflo.jpg.png" alt="Blue Mystique Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Blue Mystique</h3>
+                        <p class="bouquet-price">$119.99</p>
+                        <button class="add-to-cart-btn" data-name="Blue Mystique" data-price="119.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="lovo.jpg.jpg" alt="White Angel Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">White Bloom</h3>
+                        <p class="bouquet-price">$87.99</p>
+                        <button class="add-to-cart-btn" data-name="White Bloom" data-price="87.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bouquet-card">
+                    <div class="bouquet-image">
+                        <img src="imko.jpg.jpg" alt="Pink Paradise Bouquet">
+                    </div>
+                    <div class="bouquet-info">
+                        <h3 class="bouquet-name">Pink Paradise</h3>
+                        <p class="bouquet-price">$92.99</p>
+                        <button class="add-to-cart-btn" data-name="Pink Paradise" data-price="92.99" data-icon="🌸">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="special-offers">
+            <h2 class="section-title">Special Offers</h2>
+            <div class="offer-banner" data-target="spring-sale-section">
+                <div class="offer-ribbon">Limited Time</div>
+                <h3 class="offer-title">Spring Bloom Sale</h3>
+                <p class="offer-text">Get 25% off on all seasonal bouquets and arrangements. Use code: SPRING25 at checkout.</p>
+                <button class="shop-now-btn">Shop the Sale</button>
+            </div>
+            <div class="offer-banner">
+                <h3 class="offer-title">Subscribe & Save</h3>
+                <p class="offer-text">Join our floral subscription service and receive a fresh bouquet every month with 15% discount.</p>
+                <a href="#glip-glop-col"><button class="shop-now-btn">Learn More</button></a>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="customer-testimonials">
+            <h2 class="section-title">Customer Favorites</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The most beautiful flowers I've ever received! The arrangement was stunning and lasted for weeks."</p>
+                    <p class="testimonial-author">- Sarah J.</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Petal Paradise exceeded my expectations. The flowers were fresh, vibrant, and delivered on time."</p>
+                    <p class="testimonial-author">- Michael T.</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I order from Petal Paradise monthly for my office. Their service is impeccable and flowers always brighten our space."</p>
+                    <p class="testimonial-author">- Jennifer L.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+       
+    </div>
+
+    <!-- Enhanced Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2 class="cart-title">Your Floral Cart</h2>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-body">
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be dynamically added here -->
+                    <div class="empty-cart">
+                        <div class="empty-cart-icon">🌷</div>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some beautiful flowers to brighten your day!</p>
+                    </div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span class="total-amount">$0.00</span>
+                    </div>
+                    <button class="checkout-btn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Notification Modal -->
+    <div class="notification-modal" id="notificationModal">
+        <div class="notification-content">
+            <div class="notification-icon" id="notificationIcon">🌹</div>
+            <h3 class="notification-title" id="notificationTitle">Item Added to Cart</h3>
+            <p class="notification-message" id="notificationMessage">Your beautiful flowers have been added to your cart!</p>
+            <button class="notification-btn" id="notificationBtn">Continue Shopping</button>
+        </div>
+    </div>
 <footer id="florp-footer" class="ziggly">
   <!-- Floating petals -->
   <span class="plorp-petal"></span>
@@ -1534,21 +3497,31 @@ html, body {
     </div>
   </div>
 </footer>
- <div class="loapModalOverlay_001" id="loapModalOverlay_001">
-  <div class="loapModalBox_001">
-    <span class="loapModalClose_001" id="loapModalClose_001">&times;</span>
-    <h5>Oops! 🌸</h5>
-    <p>We couldn’t find anything matching your search.</p>
-    <button class="loapModalButton_001" id="loapModalButton_001">OK</button>
-  </div>
-</div>
 
 
-<!-- FontAwesome CDN for icons -->
-<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
- 
+  <!-- Animated flower bloom SVG background
+  <svg class="bloomOrbitSVG" viewBox="0 0 200 200" aria-hidden="true">
+    <defs>
+      <radialGradient id="petalGradient" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#f9c5d1" />
+        <stop offset="100%" stop-color="#d37e8b" />
+      </radialGradient>
+    </defs>
+    <g class="bloomGroup" transform="translate(100,100)">
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(45)" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(90)" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(135)" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(180)" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(225)" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(270)" />
+      <path class="petal" fill="url(#petalGradient)" d="M0 0 C10 -40 40 -40 30 0 C40 40 10 40 0 0 Z" transform="rotate(315)" />
+    </g>
+  </svg>
+</div> -->
+
 <script>
- // 🌿 Route Map
+     // 🌿 Route Map
   const loapRouteMap_001 = {
     "home": "index.html",
     "flower shop": "flowershop.html",
@@ -1564,22 +3537,13 @@ html, body {
       "white rose": "single flower.html",
        "daisy": "single flower.html",
         "defodils": "single flower.html",
-         "tulip": "single flower.html",
-          "orchid": "single flower.html",
-           "lavender": "single flower.html",
-            "Bluebell": "single flower.html",
-             "iris": "single flower.html",
-    "flower basket": "Flower Basket.html",
-    "wedding": "wedding.html",
+    "wedding": "ocassion.html",
     "ocassion": "ocassion.html",
     "birthday": "ocassion.html",
-    "get well soon": "ocassion.html",
      "christmas": "ocassion.html",
       "mother day": "ocassion.html",
        "father day": "ocassion.html",
         "anniversary": "ocassion.html",
-         "eid": "ocassion.html",
-          "sympathy": "ocassion.html",
            "congractulation": "ocassion.html",
 
     
@@ -1635,101 +3599,341 @@ html, body {
     }
   }
 
-  // 🌸 Modal Functions
-  function loapShowModal() {
-    loapModalOverlay.style.display = 'flex';
-  }
-  function loapHideModal() {
-    loapModalOverlay.style.display = 'none';
-  }
-
-  loapModalClose.addEventListener('click', loapHideModal);
-  loapModalButton.addEventListener('click', loapHideModal);
-  window.addEventListener('click', (e) => {
-    if (e.target === loapModalOverlay) loapHideModal();
     
-  }); 
-  
+    /* 🌷 Modal Logic */
+window.addEventListener("load", () => {
+  const auraPortal = document.getElementById("celestialRosePortal");
+  const auraSanctum = document.getElementById("petalAuroraSanctum");
+  const closeCharm = document.getElementById("petalExitCharm");
 
+  // Show modal
+  auraPortal.classList.add("showAura");
 
-  // Sparkle effect using canvas
-  const canvas = document.getElementById('sparkleCanvas');
-  const ctx = canvas.getContext('2d');
-  let width, height;
-  let sparkles = [];
+  // Auto-hide after 5 seconds
+  setTimeout(() => {
+    auraSanctum.classList.add("fadeAwayAura");
+    setTimeout(() => auraPortal.classList.remove("showAura"), 600);
+  }, 5000);
 
-  class Sparkle {
-    constructor() {
-      this.reset();
-    }
-    reset() {
-      this.x = Math.random() * width;
-      this.y = Math.random() * height;
-      this.size = 1 + Math.random() * 2;
-      this.opacity = 0;
-      this.speed = 0.02 + Math.random() * 0.02;
-      this.phase = Math.random() * Math.PI * 2;
-    }
-    update() {
-      this.opacity = 0.5 + 0.5 * Math.sin(this.phase);
-      this.phase += this.speed;
-      if (this.phase > Math.PI * 2) this.phase -= Math.PI * 2;
-    }
-    draw() {
-      ctx.beginPath();
-      ctx.fillStyle = `rgba(255, 255, 255, ${this.opacity.toFixed(2)})`;
-      ctx.shadowColor = 'rgba(255, 192, 203, 0.8)';
-      ctx.shadowBlur = 6;
-      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-      ctx.fill();
-    }
-  }
-
-  function resize() {
-    width = window.innerWidth;
-    height = window.innerHeight;
-    canvas.width = width;
-    canvas.height = height;
-  }
-
-  function animate() {
-    ctx.clearRect(0, 0, width, height);
-    sparkles.forEach(sparkle => {
-      sparkle.update();
-      sparkle.draw();
-    });
-    requestAnimationFrame(animate);
-  }
-
-  function initSparkles() {
-    sparkles = [];
-    for(let i=0; i<70; i++) {
-      sparkles.push(new Sparkle());
-    }
-  }
-
-  window.addEventListener('resize', resize);
-
-  window.addEventListener('load', () => {
-    resize();
-    initSparkles();
-    animate();
-
-    const bloomModal = document.getElementById('bloomModal');
-    bloomModal.classList.add('show');
-
-    setTimeout(() => {
-      bloomModal.classList.remove('show');
-      // Optional: remove canvas sparkle to improve performance after modal hides
-      // canvas.style.display = 'none';
-    }, 6000);
-
-    
+  // Manual close
+  closeCharm.addEventListener("click", () => {
+    auraSanctum.classList.add("fadeAwayAura");
+    setTimeout(() => auraPortal.classList.remove("showAura"), 600);
   });
+});
+      // Cart functionality
+        let cart = [];
+        const cartModal = document.getElementById('cartModal');
+        const cartItems = document.getElementById('cartItems');
+        const floatingCartCount = document.querySelector('.floating-cart-count');
+        const totalAmount = document.querySelector('.total-amount');
+        const floatingCartButton = document.querySelector('.floating-cart-button');
+        const closeCart = document.querySelector('.close-cart');
+        const checkoutBtn = document.querySelector('.checkout-btn');
+        
+        // Notification modal elements
+        const notificationModal = document.getElementById('notificationModal');
+        const notificationIcon = document.getElementById('notificationIcon');
+        const notificationTitle = document.getElementById('notificationTitle');
+        const notificationMessage = document.getElementById('notificationMessage');
+        const notificationBtn = document.getElementById('notificationBtn');
 
+        // Create falling petals
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.classList.add('petal');
+            
+            // Random size between 10px and 30px
+            const size = Math.random() * 20 + 10;
+            petal.style.width = `${size}px`;
+            petal.style.height = `${size}px`;
+            
+            // Random position across the screen
+            petal.style.left = `${Math.random() * 100}vw`;
+            
+            // Random color from pink palette
+            const pinkShades = ['#e75480', '#f8c8dc', '#fddde6', '#ff69b4', '#d8a7b1'];
+            petal.style.background = pinkShades[Math.floor(Math.random() * pinkShades.length)];
+            
+            // Random animation duration between 5s and 15s
+            const duration = Math.random() * 10 + 5;
+            petal.style.animationDuration = `${duration}s`;
+            
+            // Add to hero section
+            document.getElementById('blossom-hero').appendChild(petal);
+            
+            // Remove petal after animation completes
+            setTimeout(() => {
+                petal.remove();
+            }, duration * 1000);
+        }
 
+        // Create multiple petals
+        function createPetals() {
+            for (let i = 0; i < 15; i++) {
+                setTimeout(createPetal, i * 300);
+            }
+        }
 
- (() => {
+        // Initialize petals and keep creating them
+        createPetals();
+        setInterval(createPetals, 5000);
+
+        // Add to cart functionality
+        document.querySelectorAll('.add-to-cart-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const name = this.getAttribute('data-name');
+                const price = parseFloat(this.getAttribute('data-price'));
+                const icon = this.getAttribute('data-icon');
+                
+                addToCart(name, price, icon);
+                
+                // Visual feedback
+                this.textContent = 'Added!';
+                this.style.background = 'linear-gradient(to right, var(--sale-accent), var(--fuchsia))';
+                
+                setTimeout(() => {
+                    this.textContent = 'Add to Cart';
+                    this.style.background = 'linear-gradient(to right, var(--rose-pink), var(--fuchsia))';
+                }, 1500);
+            });
+        });
+
+        // Add item to cart
+        function addToCart(name, price, icon) {
+            const existingItem = cart.find(item => item.name === name);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    name: name,
+                    price: price,
+                    icon: icon,
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+            
+            // Show notification modal
+            showNotification('Item Added to Cart', 'Your beautiful flowers have been added to your cart!', '🌹');
+        }
+
+        // Remove item from cart
+        function removeFromCart(name) {
+            cart = cart.filter(item => item.name !== name);
+            updateCart();
+        }
+
+        // Update quantity
+        function updateQuantity(name, change) {
+            const item = cart.find(item => item.name === name);
+            
+            if (item) {
+                item.quantity += change;
+                
+                if (item.quantity <= 0) {
+                    removeFromCart(name);
+                } else {
+                    updateCart();
+                }
+            }
+        }
+
+        // Update cart display
+        function updateCart() {
+            // Update cart count
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            floatingCartCount.textContent = totalItems;
+            
+            // Update cart items
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div class="empty-cart">
+                        <div class="empty-cart-icon">🌷</div>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some beautiful flowers to brighten your day!</p>
+                    </div>
+                `;
+            } else {
+                cartItems.innerHTML = cart.map(item => `
+                    <div class="cart-item">
+                        <div class="item-info">
+                            <div class="item-icon">${item.icon}</div>
+                            <div class="item-details">
+                                <h4>${item.name}</h4>
+                                <p class="item-price">$${item.price.toFixed(2)}</p>
+                            </div>
+                        </div>
+                        <div class="item-actions">
+                            <div class="item-quantity">
+                                <button class="quantity-btn minus" data-name="${item.name}">-</button>
+                                <span class="quantity">${item.quantity}</span>
+                                <button class="quantity-btn plus" data-name="${item.name}">+</button>
+                            </div>
+                            <button class="remove-item" data-name="${item.name}">&times;</button>
+                        </div>
+                    </div>
+                `).join('');
+                
+                // Add event listeners to quantity buttons
+                document.querySelectorAll('.quantity-btn.minus').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        updateQuantity(this.getAttribute('data-name'), -1);
+                    });
+                });
+                
+                document.querySelectorAll('.quantity-btn.plus').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        updateQuantity(this.getAttribute('data-name'), 1);
+                    });
+                });
+                
+                // Add event listeners to remove buttons
+                document.querySelectorAll('.remove-item').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        removeFromCart(this.getAttribute('data-name'));
+                    });
+                });
+            }
+            
+            // Update total amount
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            totalAmount.textContent = `$${total.toFixed(2)}`;
+        }
+
+        // Show notification modal
+        function showNotification(title, message, icon) {
+            notificationTitle.textContent = title;
+            notificationMessage.textContent = message;
+            notificationIcon.textContent = icon;
+            notificationModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            // Auto close after 3 seconds
+            setTimeout(() => {
+                if (notificationModal.classList.contains('active')) {
+                    hideNotification();
+                }
+            }, 3000);
+        }
+
+        // Hide notification modal
+        function hideNotification() {
+            notificationModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Floating cart button functionality
+        floatingCartButton.addEventListener('click', () => {
+            cartModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeCart.addEventListener('click', () => {
+            cartModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close modal when clicking outside
+        cartModal.addEventListener('click', (e) => {
+            if (e.target === cartModal) {
+                cartModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Checkout functionality
+        checkoutBtn.addEventListener('click', () => {
+            if (cart.length === 0) {
+                showNotification('Empty Cart', 'Your cart is empty. Add some flowers before checking out.', '🌷');
+                return;
+            }
+            
+            showNotification('Order Confirmed', 'Thank you for your order! Your beautiful flowers will be delivered soon.', '💐');
+            cart = [];
+            updateCart();
+            setTimeout(() => {
+                cartModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }, 2000);
+        });
+
+        // Notification button functionality
+        notificationBtn.addEventListener('click', hideNotification);
+
+        // Close notification when clicking outside
+        notificationModal.addEventListener('click', (e) => {
+            if (e.target === notificationModal) {
+                hideNotification();
+            }
+        });
+
+        // Navigation functionality for category cards and buttons
+        document.querySelectorAll('.bloom-card, .shop-now-btn, .offer-banner').forEach(element => {
+            element.addEventListener('click', function() {
+                const targetId = this.getAttribute('data-target');
+                if (targetId) {
+                    const targetSection = document.getElementById(targetId);
+                    
+                    if (targetSection) {
+                        // Smooth scroll to the target section
+                        targetSection.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        
+                        // Add a visual highlight to the section
+                        targetSection.style.boxShadow = '0 0 0 4px var(--blush)';
+                        setTimeout(() => {
+                            targetSection.style.boxShadow = '';
+                        }, 2000);
+                    }
+                }
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for scroll animations
+        document.querySelectorAll('.bloom-card, .bouquet-card, .sale-card, .testimonial-card, .offer-banner').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(el);
+        });
+
+        // Enhanced button hover effects
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                if (!this.classList.contains('floating-cart-button')) {
+                    this.style.transform = 'translateY(-3px)';
+                    this.style.boxShadow = '0 7px 20px rgba(231, 84, 128, 0.4)';
+                }
+            });
+            
+            button.addEventListener('mouseleave', function() {
+                if (!this.classList.contains('floating-cart-button')) {
+                    this.style.transform = '';
+                    this.style.boxShadow = '';
+                }
+            });
+        });
+        (() => {
   const snorpForm = document.getElementById('florp-subscribe-form');
   const snorpEmail = document.getElementById('snorp-email');
   const wobbleModal = document.getElementById('wobble-modal');
@@ -1777,16 +3981,9 @@ html, body {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 })();
-
 </script>
-
-
-
-
-
-
-<script src="jquery-3.7.1 (1).js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="jquery-3.7.1.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
 </body>
 </html>
