@@ -50,3 +50,5 @@
 # FloralDecors
 # whole-project
 # whole-project
+# floral-website
+# website-project
