@@ -39,3 +39,4 @@
 - `app.js` - Added carousel logic with indicators and navigation
 # FloralDecors
 # FloralDecors
+# FloralDecors
